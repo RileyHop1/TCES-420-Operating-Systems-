@@ -1,0 +1,241 @@
+diff -ru original/src/cpu.c src/cpu.c
+--- original/src/cpu.c	2026-11-28 12:18:08
++++ src/cpu.c	2026-11-28 12:20:01
+@@ -10,19 +10,28 @@
+ 
+         unsigned int id = job_id(j);
+ 
++        // Read-only values captured for logging.
++        unsigned int owner = job_owner_id(j);
++        unsigned int phase_num = (unsigned int)job_phase_index(j) + 1;
++        unsigned int total = (unsigned int)job_phase_amount(j);
++
+         const Phase *p = job_current_phase(j);
+         uint32_t d = phase_duration(p);
+ 
+         // Execute the CPU phase.
+-        printf("[CPU] Job %u executing for %u seconds\n",
+-               id, (unsigned int)d);
++        printf("[CPU] owner=%u job=%u event=EXECUTE phase=%u total=%u "
++               "type=%s duration=%u\n",
++               owner, id, phase_num, total,
++               phase_state_name(phase_state(p)), (unsigned int)d);
+ 
+         sleep(d);
+         p = advance_phase(j);
+ 
+         // Handle completed jobs.
+         if (p == NULL) {
+-            printf("[CPU] Job %u completed -> Finished Queue\n", id);
++            printf("[CPU] owner=%u job=%u event=COMPLETE phase=%u total=%u "
++                   "from=CPU to=FINISHED\n",
++                   owner, id, phase_num, total);
+             push_queue(ctx->finish, j);
+             continue;
+         }
+@@ -32,12 +41,16 @@
+         // Schedule the next phase.
+         switch (state) {
+             case RUNNABLE:
+-                printf("[CPU] Job %u -> CPU Queue\n", id);
++                printf("[CPU] owner=%u job=%u event=TRANSITION phase=%u total=%u "
++                       "from=CPU to=CPU\n",
++                       owner, id, phase_num, total);
+                 push_queue(ctx->cpu, j);
+                 break;
+ 
+             case IOBOUND:
+-                printf("[CPU] Job %u -> I/O Queue\n", id);
++                printf("[CPU] owner=%u job=%u event=TRANSITION phase=%u total=%u "
++                       "from=CPU to=IO\n",
++                       owner, id, phase_num, total);
+                 push_queue(ctx->io, j);
+                 break;
+ 
+diff -ru original/src/io.c src/io.c
+--- original/src/io.c	2026-11-28 12:18:08
++++ src/io.c	2026-11-28 12:20:01
+@@ -9,19 +9,28 @@
+ 
+         unsigned int id = job_id(j);
+ 
++        // Read-only values captured for logging.
++        unsigned int owner = job_owner_id(j);
++        unsigned int phase_num = (unsigned int)job_phase_index(j) + 1;
++        unsigned int total = (unsigned int)job_phase_amount(j);
++
+         const Phase *p = job_current_phase(j);
+         uint32_t d = phase_duration(p);
+ 
+         // Execute the I/O phase.
+-        printf("[IO] Job %u executing for %u seconds\n",
+-               id, (unsigned int)d);
++        printf("[IO] owner=%u job=%u event=EXECUTE phase=%u total=%u "
++               "type=%s duration=%u\n",
++               owner, id, phase_num, total,
++               phase_state_name(phase_state(p)), (unsigned int)d);
+ 
+         sleep(d);
+         p = advance_phase(j);
+ 
+         // Handle completed jobs.
+         if (p == NULL) {
+-            printf("[IO] Job %u completed -> Finished Queue\n", id);
++            printf("[IO] owner=%u job=%u event=COMPLETE phase=%u total=%u "
++                   "from=IO to=FINISHED\n",
++                   owner, id, phase_num, total);
+             push_queue(ctx->finish, j);
+             continue;
+         }
+@@ -31,12 +40,16 @@
+         // Schedule the next phase.
+         switch (state) {
+             case RUNNABLE:
+-                printf("[IO] Job %u -> CPU Queue\n", id);
++                printf("[IO] owner=%u job=%u event=TRANSITION phase=%u total=%u "
++                       "from=IO to=CPU\n",
++                       owner, id, phase_num, total);
+                 push_queue(ctx->cpu, j);
+                 break;
+ 
+             case IOBOUND:
+-                printf("[IO] Job %u -> I/O Queue\n", id);
++                printf("[IO] owner=%u job=%u event=TRANSITION phase=%u total=%u "
++                       "from=IO to=IO\n",
++                       owner, id, phase_num, total);
+                 push_queue(ctx->io, j);
+                 break;
+ 
+diff -ru original/src/scheduler.c src/scheduler.c
+--- original/src/scheduler.c	2026-11-28 12:18:08
++++ src/scheduler.c	2026-11-28 12:20:12
+@@ -7,6 +7,11 @@
+ 
+ int run_scheduler(void) {
+ 
++    printf("[SCHEDULER] event=START cpu_workers=%d io_workers=%d "
++           "submitters=%d jobs_per_submitter=%d total_jobs=%d\n",
++           CPU_WORKERS, IO_WORKERS, SUBMISSION_WORKERS,
++           JOBS_PER_SUBMISSION, TOTAL_JOBS);
++
+     Queue *cpu = create_queue();
+     Queue *io = create_queue();
+     Queue *sub = create_queue();
+@@ -101,6 +106,8 @@
+     destroy_queue(&cpu);
+     destroy_queue(&io);
+     destroy_queue(&sub);
++
++    printf("[SCHEDULER] event=SHUTDOWN status=NORMAL\n");
+ 
+     return 0;
+ 
+diff -ru original/src/submission.c src/submission.c
+--- original/src/submission.c	2026-11-28 12:18:08
++++ src/submission.c	2026-11-28 12:20:12
+@@ -50,11 +50,15 @@
+                 exit(EXIT_FAILURE);
+             }
+ 
+-            push_queue(cpu, j);
+-
+-            printf("[SUBMISSION %u] Submitting job %u to CPU Queue\n",
++            // Log before push_queue transfers ownership of the job,
++            // so the SUBMIT entry always precedes its first EXECUTE.
++            printf("[SUBMISSION] owner=%u job=%u event=SUBMIT phases=%u "
++                   "to=CPU\n",
+                 (unsigned int)id,
+-                (unsigned int)jobs_created);
++                (unsigned int)jobs_created,
++                (unsigned int)job_phase_amount(j));
++
++            push_queue(cpu, j);
+ 
+             jobs_created++;
+         }
+diff -ru original/src/utils.c src/utils.c
+--- original/src/utils.c	2026-11-28 12:18:08
++++ src/utils.c	2026-11-28 12:19:51
+@@ -201,8 +201,9 @@
+             queue->size--;
+             current->next = NULL;
+ 
+-            // Preserve the ID for logging.
++            // Preserve the IDs for logging.
+             uint8_t job_id = current->id;
++            uint8_t job_owner = current->owner_id;
+ 
+             check_pthread(
+                 pthread_mutex_unlock(&queue->mutex),
+@@ -211,9 +212,12 @@
+ 
+             destroy_job(&current);
+ 
+-            printf("[SUBMISSION %u] Job %u completed and freed\n",
+-                   (unsigned int)owner_id,
+-                   (unsigned int)job_id);
++            // owner = the job's recorded owner; reclaimer = the
++            // submission thread that freed it. They must match.
++            printf("[SUBMISSION] owner=%u job=%u event=FREE reclaimer=%u\n",
++                   (unsigned int)job_owner,
++                   (unsigned int)job_id,
++                   (unsigned int)owner_id);
+ 
+             return 0;
+         }
+@@ -397,4 +401,32 @@
+     }
+ 
+     return job->id;
++}
++
++/* ============ Read-Only Logging Accessors ============ */
++
++uint8_t job_owner_id(const Job *job) {
++    if (job == NULL) {
++        fprintf(stderr, "[ERROR] Invalid job pointer\n");
++        exit(EXIT_FAILURE);
++    }
++
++    return job->owner_id;
++}
++
++size_t job_phase_index(const Job *job) {
++    if (job == NULL) {
++        fprintf(stderr, "[ERROR] Invalid job pointer\n");
++        exit(EXIT_FAILURE);
++    }
++
++    return job->current_phase;
++}
++
++const char *phase_state_name(Job_State state) {
++    switch (state) {
++        case RUNNABLE: return "CPU";
++        case IOBOUND:  return "IO";
++        default:       return "UNKNOWN";
++    }
+ }
+\ No newline at end of file
+diff -ru original/include/utils.h include/utils.h
+--- original/include/utils.h	2026-11-28 12:18:08
++++ include/utils.h	2026-11-28 12:19:51
+@@ -94,4 +94,18 @@
+ 
+ uint8_t job_id(const Job *job);
+ 
++/* ============ Read-Only Logging Accessors ============ */
++
++// Returns the owner (submission thread) ID of a job.
++// Read-only; does not modify the job.
++uint8_t job_owner_id(const Job *job);
++
++// Returns the zero-based index of the job's current phase.
++// Equals job_phase_amount(job) once every phase has run.
++// Read-only; does not modify the job.
++size_t job_phase_index(const Job *job);
++
++// Returns a constant log label ("CPU" or "IO") for a phase state.
++const char *phase_state_name(Job_State state);
++
+ #endif

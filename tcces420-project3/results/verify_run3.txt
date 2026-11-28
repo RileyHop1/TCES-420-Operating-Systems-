@@ -1,0 +1,37 @@
+========== SCHEDULER VERIFICATION ==========
+
+[PASS] Total jobs submitted: 100/100
+[PASS] Submission threads observed: 4/4
+[PASS] Jobs per submission thread (expected 25): 0:25, 1:25, 2:25, 3:25
+[PASS] Unique jobs: 100/100
+[PASS] Total phases executed: 500/500
+[PASS] Unique phases executed: 500/500
+[PASS] Jobs with exactly 5 phases: 100/100
+[PASS] Unrecognized or malformed scheduler events: 0
+[PASS] Duplicate job submissions: 0
+[PASS] Events before job submission: 0
+[PASS] Jobs not beginning with a CPU phase: 0
+[PASS] Jobs with incorrect phase count: 0
+[PASS] Duplicate phase executions: 0
+[PASS] Missing phase executions: 0
+[PASS] Out-of-order phases: 0
+[PASS] Incorrect worker types: 0
+[PASS] Invalid queue transitions: 0
+[PASS] Premature job completions: 0
+[PASS] Duplicate job completions: 0
+[PASS] Activity after job completion: 0
+[PASS] Reclamations before completion: 0
+[PASS] Duplicate memory reclamations: 0
+[PASS] Jobs reclaimed by incorrect owners: 0
+[PASS] Jobs completed: 100/100
+[PASS] Jobs reclaimed: 100/100
+[PASS] Jobs remaining unfinished: 0
+[PASS] Completed jobs not reclaimed: 0
+[PASS] Incorrect memory reclamations: 0
+[PASS] Scheduler START/SHUTDOWN marker problems: 0
+
+CPU phases executed: 291 (total duration 558s)
+IO phases executed: 209 (total duration 437s)
+Event lines parsed: 1202
+
+RESULT: ALL CHECKS PASSED

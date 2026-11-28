@@ -1,0 +1,50 @@
+# corruption: replayed final EXECUTE of owner=2 job=0 after its FREE
+# exit code: 1
+
+========== SCHEDULER VERIFICATION ==========
+
+[PASS] Total jobs submitted: 100/100
+[PASS] Submission threads observed: 4/4
+[PASS] Jobs per submission thread (expected 25): 0:25, 1:25, 2:25, 3:25
+[PASS] Unique jobs: 100/100
+[FAIL] Total phases executed: 501/500
+[PASS] Unique phases executed: 500/500
+[PASS] Jobs with exactly 5 phases: 100/100
+[PASS] Unrecognized or malformed scheduler events: 0
+[PASS] Duplicate job submissions: 0
+[PASS] Events before job submission: 0
+[PASS] Jobs not beginning with a CPU phase: 0
+[PASS] Jobs with incorrect phase count: 0
+[FAIL] Duplicate phase executions: 1
+[PASS] Missing phase executions: 0
+[PASS] Out-of-order phases: 0
+[PASS] Incorrect worker types: 0
+[PASS] Invalid queue transitions: 0
+[PASS] Premature job completions: 0
+[PASS] Duplicate job completions: 0
+[FAIL] Activity after job completion: 1
+[PASS] Reclamations before completion: 0
+[PASS] Duplicate memory reclamations: 0
+[PASS] Jobs reclaimed by incorrect owners: 0
+[PASS] Jobs completed: 100/100
+[PASS] Jobs reclaimed: 100/100
+[PASS] Jobs remaining unfinished: 0
+[PASS] Completed jobs not reclaimed: 0
+[PASS] Incorrect memory reclamations: 0
+[PASS] Scheduler START/SHUTDOWN marker problems: 0
+
+CPU phases executed: 292 (total duration 560s)
+IO phases executed: 209 (total duration 437s)
+Event lines parsed: 1203
+
+---------- FAILURE DETAILS ----------
+
+Duplicate phase executions (1):
+    [owner=2 job=0, phase=5, line 118] phase already executed at line 63
+        > [CPU] owner=2 job=0 event=EXECUTE phase=5 total=5 type=CPU duration=2
+
+Activity after job completion (1):
+    [owner=2 job=0, phase=5, line 118] phase executed after job was reclaimed (line 117)
+        > [CPU] owner=2 job=0 event=EXECUTE phase=5 total=5 type=CPU duration=2
+
+RESULT: VERIFICATION FAILED

@@ -1,0 +1,57 @@
+# corruption: deleted EXECUTE phase 3 of owner=2 job=0 (line 27)
+# exit code: 1
+
+========== SCHEDULER VERIFICATION ==========
+
+[PASS] Total jobs submitted: 100/100
+[PASS] Submission threads observed: 4/4
+[PASS] Jobs per submission thread (expected 25): 0:25, 1:25, 2:25, 3:25
+[PASS] Unique jobs: 100/100
+[FAIL] Total phases executed: 499/500
+[FAIL] Unique phases executed: 499/500
+[FAIL] Jobs with exactly 5 phases: 99/100
+[PASS] Unrecognized or malformed scheduler events: 0
+[PASS] Duplicate job submissions: 0
+[PASS] Events before job submission: 0
+[PASS] Jobs not beginning with a CPU phase: 0
+[PASS] Jobs with incorrect phase count: 0
+[PASS] Duplicate phase executions: 0
+[FAIL] Missing phase executions: 1
+[FAIL] Out-of-order phases: 1
+[PASS] Incorrect worker types: 0
+[FAIL] Invalid queue transitions: 1
+[FAIL] Premature job completions: 1
+[PASS] Duplicate job completions: 0
+[PASS] Activity after job completion: 0
+[PASS] Reclamations before completion: 0
+[PASS] Duplicate memory reclamations: 0
+[PASS] Jobs reclaimed by incorrect owners: 0
+[PASS] Jobs completed: 100/100
+[PASS] Jobs reclaimed: 100/100
+[PASS] Jobs remaining unfinished: 0
+[PASS] Completed jobs not reclaimed: 0
+[PASS] Incorrect memory reclamations: 0
+[PASS] Scheduler START/SHUTDOWN marker problems: 0
+
+CPU phases executed: 291 (total duration 558s)
+IO phases executed: 208 (total duration 434s)
+Event lines parsed: 1201
+
+---------- FAILURE DETAILS ----------
+
+Missing phase executions (1):
+    [owner=2 job=0, phase=3] phase never executed (job submitted at line 5)
+
+Out-of-order phases (1):
+    [owner=2 job=0, phase=4, line 51] expected phase 3, got phase 4
+        > [CPU] owner=2 job=0 event=EXECUTE phase=4 total=5 type=CPU duration=1
+
+Invalid queue transitions (1):
+    [owner=2 job=0, phase=3, line 48] transition after phase 3 but nothing was executing
+        > [IO] owner=2 job=0 event=TRANSITION phase=3 total=5 from=IO to=CPU
+
+Premature job completions (1):
+    [owner=2 job=0, phase=5, line 86] completed after phase 5 of 5; phases never executed: 3
+        > [CPU] owner=2 job=0 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+
+RESULT: VERIFICATION FAILED

@@ -1,0 +1,50 @@
+# corruption: first phase of owner=0 job=0 relabelled type=IO (line 4)
+# exit code: 1
+
+========== SCHEDULER VERIFICATION ==========
+
+[PASS] Total jobs submitted: 100/100
+[PASS] Submission threads observed: 4/4
+[PASS] Jobs per submission thread (expected 25): 0:25, 1:25, 2:25, 3:25
+[PASS] Unique jobs: 100/100
+[PASS] Total phases executed: 500/500
+[PASS] Unique phases executed: 500/500
+[PASS] Jobs with exactly 5 phases: 100/100
+[PASS] Unrecognized or malformed scheduler events: 0
+[PASS] Duplicate job submissions: 0
+[PASS] Events before job submission: 0
+[FAIL] Jobs not beginning with a CPU phase: 1
+[PASS] Jobs with incorrect phase count: 0
+[PASS] Duplicate phase executions: 0
+[PASS] Missing phase executions: 0
+[PASS] Out-of-order phases: 0
+[FAIL] Incorrect worker types: 1
+[PASS] Invalid queue transitions: 0
+[PASS] Premature job completions: 0
+[PASS] Duplicate job completions: 0
+[PASS] Activity after job completion: 0
+[PASS] Reclamations before completion: 0
+[PASS] Duplicate memory reclamations: 0
+[PASS] Jobs reclaimed by incorrect owners: 0
+[PASS] Jobs completed: 100/100
+[PASS] Jobs reclaimed: 100/100
+[PASS] Jobs remaining unfinished: 0
+[PASS] Completed jobs not reclaimed: 0
+[PASS] Incorrect memory reclamations: 0
+[PASS] Scheduler START/SHUTDOWN marker problems: 0
+
+CPU phases executed: 290 (total duration 556s)
+IO phases executed: 210 (total duration 439s)
+Event lines parsed: 1202
+
+---------- FAILURE DETAILS ----------
+
+Jobs not beginning with a CPU phase (1):
+    [owner=0 job=0, phase=1, line 4] first phase has type IO; jobs must begin with a CPU phase
+        > [CPU] owner=0 job=0 event=EXECUTE phase=1 total=5 type=IO duration=2
+
+Incorrect worker types (1):
+    [owner=0 job=0, phase=1, line 4] IO phase executed by a CPU worker
+        > [CPU] owner=0 job=0 event=EXECUTE phase=1 total=5 type=IO duration=2
+
+RESULT: VERIFICATION FAILED

@@ -1,0 +1,6 @@
+./build/main > output.txt  0.01s user 0.02s system 0% cpu 1:57.41 total
+run1 exit=0
+./build/main > results/output_run2.txt  0.01s user 0.02s system 0% cpu 1:57.15 total
+run2 exit=0
+./build/main > results/output_run3.txt  0.01s user 0.02s system 0% cpu 1:57.16 total
+run3 exit=0

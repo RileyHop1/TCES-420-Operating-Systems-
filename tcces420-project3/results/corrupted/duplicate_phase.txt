@@ -1,0 +1,1203 @@
+[SCHEDULER] event=START cpu_workers=8 io_workers=4 submitters=4 jobs_per_submitter=25 total_jobs=100
+[SUBMISSION] owner=0 job=0 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=1 job=0 event=SUBMIT phases=5 to=CPU
+[CPU] owner=0 job=0 event=EXECUTE phase=1 total=5 type=CPU duration=2
+[SUBMISSION] owner=2 job=0 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=3 job=0 event=SUBMIT phases=5 to=CPU
+[CPU] owner=1 job=0 event=EXECUTE phase=1 total=5 type=CPU duration=3
+[CPU] owner=2 job=0 event=EXECUTE phase=1 total=5 type=CPU duration=1
+[CPU] owner=3 job=0 event=EXECUTE phase=1 total=5 type=CPU duration=2
+[CPU] owner=2 job=0 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[IO] owner=2 job=0 event=EXECUTE phase=2 total=5 type=IO duration=2
+[CPU] owner=3 job=0 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[CPU] owner=0 job=0 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[CPU] owner=3 job=0 event=EXECUTE phase=2 total=5 type=CPU duration=3
+[IO] owner=0 job=0 event=EXECUTE phase=2 total=5 type=IO duration=3
+[SUBMISSION] owner=0 job=1 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=2 job=1 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=1 job=1 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=3 job=1 event=SUBMIT phases=5 to=CPU
+[CPU] owner=1 job=0 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[IO] owner=2 job=0 event=TRANSITION phase=2 total=5 from=IO to=IO
+[CPU] owner=0 job=1 event=EXECUTE phase=1 total=5 type=CPU duration=2
+[CPU] owner=2 job=1 event=EXECUTE phase=1 total=5 type=CPU duration=2
+[CPU] owner=1 job=1 event=EXECUTE phase=1 total=5 type=CPU duration=2
+[CPU] owner=3 job=1 event=EXECUTE phase=1 total=5 type=CPU duration=2
+[CPU] owner=1 job=0 event=EXECUTE phase=2 total=5 type=CPU duration=1
+[IO] owner=2 job=0 event=EXECUTE phase=3 total=5 type=IO duration=3
+[IO] owner=2 job=0 event=EXECUTE phase=3 total=5 type=IO duration=3
+[CPU] owner=1 job=0 event=TRANSITION phase=2 total=5 from=CPU to=CPU
+[CPU] owner=1 job=0 event=EXECUTE phase=3 total=5 type=CPU duration=2
+[CPU] owner=1 job=1 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[CPU] owner=3 job=0 event=TRANSITION phase=2 total=5 from=CPU to=IO
+[CPU] owner=1 job=1 event=EXECUTE phase=2 total=5 type=CPU duration=1
+[IO] owner=3 job=0 event=EXECUTE phase=3 total=5 type=IO duration=3
+[IO] owner=0 job=0 event=TRANSITION phase=2 total=5 from=IO to=CPU
+[CPU] owner=0 job=0 event=EXECUTE phase=3 total=5 type=CPU duration=2
+[CPU] owner=0 job=1 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[CPU] owner=2 job=1 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[CPU] owner=3 job=1 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[CPU] owner=0 job=1 event=EXECUTE phase=2 total=5 type=CPU duration=3
+[IO] owner=2 job=1 event=EXECUTE phase=2 total=5 type=IO duration=3
+[IO] owner=3 job=1 event=EXECUTE phase=2 total=5 type=IO duration=1
+[SUBMISSION] owner=1 job=2 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=2 job=2 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=0 job=2 event=SUBMIT phases=5 to=CPU
+[CPU] owner=1 job=2 event=EXECUTE phase=1 total=5 type=CPU duration=3
+[CPU] owner=2 job=2 event=EXECUTE phase=1 total=5 type=CPU duration=3
+[CPU] owner=0 job=2 event=EXECUTE phase=1 total=5 type=CPU duration=2
+[SUBMISSION] owner=3 job=2 event=SUBMIT phases=5 to=CPU
+[IO] owner=2 job=0 event=TRANSITION phase=3 total=5 from=IO to=CPU
+[CPU] owner=3 job=2 event=EXECUTE phase=1 total=5 type=CPU duration=1
+[CPU] owner=1 job=1 event=TRANSITION phase=2 total=5 from=CPU to=IO
+[CPU] owner=2 job=0 event=EXECUTE phase=4 total=5 type=CPU duration=1
+[IO] owner=1 job=1 event=EXECUTE phase=3 total=5 type=IO duration=2
+[CPU] owner=1 job=0 event=TRANSITION phase=3 total=5 from=CPU to=CPU
+[CPU] owner=1 job=0 event=EXECUTE phase=4 total=5 type=CPU duration=1
+[IO] owner=3 job=1 event=TRANSITION phase=2 total=5 from=IO to=IO
+[IO] owner=3 job=1 event=EXECUTE phase=3 total=5 type=IO duration=3
+[CPU] owner=0 job=0 event=TRANSITION phase=3 total=5 from=CPU to=CPU
+[CPU] owner=0 job=0 event=EXECUTE phase=4 total=5 type=CPU duration=1
+[CPU] owner=3 job=2 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[CPU] owner=3 job=2 event=EXECUTE phase=2 total=5 type=CPU duration=3
+[CPU] owner=2 job=0 event=TRANSITION phase=4 total=5 from=CPU to=CPU
+[CPU] owner=2 job=0 event=EXECUTE phase=5 total=5 type=CPU duration=2
+[CPU] owner=1 job=0 event=TRANSITION phase=4 total=5 from=CPU to=IO
+[IO] owner=3 job=0 event=TRANSITION phase=3 total=5 from=IO to=CPU
+[IO] owner=2 job=1 event=TRANSITION phase=2 total=5 from=IO to=CPU
+[CPU] owner=0 job=1 event=TRANSITION phase=2 total=5 from=CPU to=CPU
+[IO] owner=1 job=0 event=EXECUTE phase=5 total=5 type=IO duration=1
+[CPU] owner=3 job=0 event=EXECUTE phase=4 total=5 type=CPU duration=1
+[CPU] owner=2 job=1 event=EXECUTE phase=3 total=5 type=CPU duration=1
+[CPU] owner=0 job=2 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[CPU] owner=0 job=1 event=EXECUTE phase=3 total=5 type=CPU duration=3
+[IO] owner=1 job=1 event=TRANSITION phase=3 total=5 from=IO to=CPU
+[CPU] owner=0 job=0 event=TRANSITION phase=4 total=5 from=CPU to=CPU
+[CPU] owner=0 job=2 event=EXECUTE phase=2 total=5 type=CPU duration=1
+[CPU] owner=3 job=0 event=TRANSITION phase=4 total=5 from=CPU to=CPU
+[CPU] owner=1 job=1 event=EXECUTE phase=4 total=5 type=CPU duration=1
+[SUBMISSION] owner=1 job=3 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=0 job=3 event=SUBMIT phases=5 to=CPU
+[CPU] owner=2 job=2 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[CPU] owner=0 job=0 event=EXECUTE phase=5 total=5 type=CPU duration=3
+[SUBMISSION] owner=2 job=3 event=SUBMIT phases=5 to=CPU
+[CPU] owner=1 job=2 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[SUBMISSION] owner=3 job=3 event=SUBMIT phases=5 to=CPU
+[CPU] owner=3 job=0 event=EXECUTE phase=5 total=5 type=CPU duration=1
+[CPU] owner=2 job=1 event=TRANSITION phase=3 total=5 from=CPU to=IO
+[CPU] owner=2 job=0 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[CPU] owner=1 job=3 event=EXECUTE phase=1 total=5 type=CPU duration=3
+[IO] owner=2 job=1 event=EXECUTE phase=4 total=5 type=IO duration=3
+[CPU] owner=0 job=3 event=EXECUTE phase=1 total=5 type=CPU duration=1
+[IO] owner=1 job=0 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=3 job=1 event=TRANSITION phase=3 total=5 from=IO to=CPU
+[CPU] owner=0 job=2 event=TRANSITION phase=2 total=5 from=CPU to=IO
+[CPU] owner=2 job=2 event=EXECUTE phase=2 total=5 type=CPU duration=3
+[IO] owner=0 job=2 event=EXECUTE phase=3 total=5 type=IO duration=1
+[CPU] owner=1 job=1 event=TRANSITION phase=4 total=5 from=CPU to=IO
+[CPU] owner=2 job=3 event=EXECUTE phase=1 total=5 type=CPU duration=3
+[IO] owner=1 job=1 event=EXECUTE phase=5 total=5 type=IO duration=3
+[CPU] owner=3 job=2 event=TRANSITION phase=2 total=5 from=CPU to=CPU
+[CPU] owner=1 job=2 event=EXECUTE phase=2 total=5 type=CPU duration=1
+[CPU] owner=3 job=0 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[CPU] owner=0 job=3 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[CPU] owner=3 job=3 event=EXECUTE phase=1 total=5 type=CPU duration=2
+[CPU] owner=3 job=1 event=EXECUTE phase=4 total=5 type=CPU duration=1
+[IO] owner=0 job=2 event=TRANSITION phase=3 total=5 from=IO to=IO
+[IO] owner=0 job=2 event=EXECUTE phase=4 total=5 type=IO duration=2
+[CPU] owner=0 job=1 event=TRANSITION phase=3 total=5 from=CPU to=IO
+[CPU] owner=3 job=2 event=EXECUTE phase=3 total=5 type=CPU duration=2
+[IO] owner=0 job=1 event=EXECUTE phase=4 total=5 type=IO duration=3
+[CPU] owner=1 job=2 event=TRANSITION phase=2 total=5 from=CPU to=IO
+[CPU] owner=0 job=3 event=EXECUTE phase=2 total=5 type=CPU duration=2
+[CPU] owner=3 job=1 event=TRANSITION phase=4 total=5 from=CPU to=CPU
+[CPU] owner=3 job=1 event=EXECUTE phase=5 total=5 type=CPU duration=2
+[CPU] owner=1 job=3 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[SUBMISSION] owner=2 job=4 event=SUBMIT phases=5 to=CPU
+[CPU] owner=1 job=3 event=EXECUTE phase=2 total=5 type=CPU duration=2
+[SUBMISSION] owner=2 job=0 event=FREE reclaimer=2
+[SUBMISSION] owner=3 job=4 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=1 job=4 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=1 job=0 event=FREE reclaimer=1
+[IO] owner=2 job=1 event=TRANSITION phase=4 total=5 from=IO to=IO
+[IO] owner=1 job=2 event=EXECUTE phase=3 total=5 type=IO duration=3
+[SUBMISSION] owner=3 job=0 event=FREE reclaimer=3
+[SUBMISSION] owner=0 job=4 event=SUBMIT phases=5 to=CPU
+[CPU] owner=0 job=0 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[CPU] owner=2 job=4 event=EXECUTE phase=1 total=5 type=CPU duration=3
+[CPU] owner=3 job=3 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[CPU] owner=2 job=2 event=TRANSITION phase=2 total=5 from=CPU to=IO
+[CPU] owner=3 job=4 event=EXECUTE phase=1 total=5 type=CPU duration=3
+[CPU] owner=1 job=4 event=EXECUTE phase=1 total=5 type=CPU duration=2
+[IO] owner=0 job=2 event=TRANSITION phase=4 total=5 from=IO to=IO
+[IO] owner=2 job=1 event=EXECUTE phase=5 total=5 type=IO duration=1
+[CPU] owner=2 job=3 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[CPU] owner=0 job=4 event=EXECUTE phase=1 total=5 type=CPU duration=2
+[IO] owner=1 job=1 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=3 job=3 event=EXECUTE phase=2 total=5 type=IO duration=3
+[CPU] owner=3 job=2 event=TRANSITION phase=3 total=5 from=CPU to=IO
+[CPU] owner=0 job=3 event=TRANSITION phase=2 total=5 from=CPU to=IO
+[CPU] owner=3 job=1 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[IO] owner=2 job=1 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=2 job=2 event=EXECUTE phase=3 total=5 type=IO duration=3
+[CPU] owner=1 job=3 event=TRANSITION phase=2 total=5 from=CPU to=IO
+[IO] owner=0 job=1 event=TRANSITION phase=4 total=5 from=IO to=IO
+[IO] owner=0 job=2 event=EXECUTE phase=5 total=5 type=IO duration=1
+[CPU] owner=1 job=4 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[SUBMISSION] owner=2 job=5 event=SUBMIT phases=5 to=CPU
+[CPU] owner=2 job=5 event=EXECUTE phase=1 total=5 type=CPU duration=1
+[SUBMISSION] owner=2 job=1 event=FREE reclaimer=2
+[IO] owner=1 job=2 event=TRANSITION phase=3 total=5 from=IO to=IO
+[IO] owner=2 job=3 event=EXECUTE phase=2 total=5 type=IO duration=2
+[SUBMISSION] owner=1 job=5 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=1 job=1 event=FREE reclaimer=1
+[CPU] owner=1 job=5 event=EXECUTE phase=1 total=5 type=CPU duration=2
+[SUBMISSION] owner=0 job=5 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=0 job=0 event=FREE reclaimer=0
+[CPU] owner=0 job=4 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[CPU] owner=0 job=5 event=EXECUTE phase=1 total=5 type=CPU duration=3
+[SUBMISSION] owner=3 job=5 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=3 job=1 event=FREE reclaimer=3
+[CPU] owner=2 job=4 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[CPU] owner=3 job=5 event=EXECUTE phase=1 total=5 type=CPU duration=3
+[CPU] owner=3 job=4 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[IO] owner=0 job=2 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=3 job=2 event=EXECUTE phase=4 total=5 type=IO duration=2
+[IO] owner=3 job=3 event=TRANSITION phase=2 total=5 from=IO to=IO
+[IO] owner=0 job=3 event=EXECUTE phase=3 total=5 type=IO duration=3
+[CPU] owner=2 job=5 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[IO] owner=2 job=2 event=TRANSITION phase=3 total=5 from=IO to=IO
+[IO] owner=1 job=3 event=EXECUTE phase=3 total=5 type=IO duration=1
+[CPU] owner=1 job=5 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[IO] owner=2 job=3 event=TRANSITION phase=2 total=5 from=IO to=IO
+[IO] owner=0 job=1 event=EXECUTE phase=5 total=5 type=IO duration=2
+[IO] owner=3 job=2 event=TRANSITION phase=4 total=5 from=IO to=CPU
+[IO] owner=1 job=4 event=EXECUTE phase=2 total=5 type=IO duration=3
+[CPU] owner=3 job=2 event=EXECUTE phase=5 total=5 type=CPU duration=1
+[IO] owner=1 job=3 event=TRANSITION phase=3 total=5 from=IO to=CPU
+[IO] owner=1 job=2 event=EXECUTE phase=4 total=5 type=IO duration=2
+[CPU] owner=1 job=3 event=EXECUTE phase=4 total=5 type=CPU duration=3
+[CPU] owner=0 job=5 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[SUBMISSION] owner=2 job=6 event=SUBMIT phases=5 to=CPU
+[CPU] owner=0 job=5 event=EXECUTE phase=2 total=5 type=CPU duration=2
+[CPU] owner=2 job=6 event=EXECUTE phase=1 total=5 type=CPU duration=3
+[CPU] owner=3 job=5 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[SUBMISSION] owner=1 job=6 event=SUBMIT phases=5 to=CPU
+[CPU] owner=1 job=6 event=EXECUTE phase=1 total=5 type=CPU duration=3
+[SUBMISSION] owner=3 job=6 event=SUBMIT phases=5 to=CPU
+[CPU] owner=3 job=5 event=EXECUTE phase=2 total=5 type=CPU duration=2
+[CPU] owner=3 job=6 event=EXECUTE phase=1 total=5 type=CPU duration=1
+[SUBMISSION] owner=0 job=6 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=0 job=2 event=FREE reclaimer=0
+[CPU] owner=0 job=6 event=EXECUTE phase=1 total=5 type=CPU duration=2
+[CPU] owner=3 job=2 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[IO] owner=0 job=3 event=TRANSITION phase=3 total=5 from=IO to=CPU
+[IO] owner=0 job=4 event=EXECUTE phase=2 total=5 type=IO duration=1
+[CPU] owner=0 job=3 event=EXECUTE phase=4 total=5 type=CPU duration=2
+[CPU] owner=3 job=6 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[CPU] owner=3 job=6 event=EXECUTE phase=2 total=5 type=CPU duration=3
+[IO] owner=0 job=1 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=2 job=4 event=EXECUTE phase=2 total=5 type=IO duration=2
+[IO] owner=1 job=2 event=TRANSITION phase=4 total=5 from=IO to=IO
+[IO] owner=3 job=4 event=EXECUTE phase=2 total=5 type=IO duration=1
+[CPU] owner=0 job=5 event=TRANSITION phase=2 total=5 from=CPU to=CPU
+[CPU] owner=0 job=5 event=EXECUTE phase=3 total=5 type=CPU duration=2
+[CPU] owner=3 job=5 event=TRANSITION phase=2 total=5 from=CPU to=IO
+[IO] owner=0 job=4 event=TRANSITION phase=2 total=5 from=IO to=IO
+[IO] owner=3 job=3 event=EXECUTE phase=3 total=5 type=IO duration=3
+[CPU] owner=0 job=6 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[CPU] owner=0 job=6 event=EXECUTE phase=2 total=5 type=CPU duration=1
+[IO] owner=1 job=4 event=TRANSITION phase=2 total=5 from=IO to=CPU
+[CPU] owner=1 job=4 event=EXECUTE phase=3 total=5 type=CPU duration=3
+[IO] owner=2 job=5 event=EXECUTE phase=2 total=5 type=IO duration=2
+[CPU] owner=1 job=3 event=TRANSITION phase=4 total=5 from=CPU to=IO
+[IO] owner=3 job=4 event=TRANSITION phase=2 total=5 from=IO to=IO
+[IO] owner=2 job=2 event=EXECUTE phase=4 total=5 type=IO duration=2
+[CPU] owner=2 job=6 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[SUBMISSION] owner=2 job=7 event=SUBMIT phases=5 to=CPU
+[CPU] owner=2 job=6 event=EXECUTE phase=2 total=5 type=CPU duration=3
+[CPU] owner=2 job=7 event=EXECUTE phase=1 total=5 type=CPU duration=1
+[CPU] owner=0 job=3 event=TRANSITION phase=4 total=5 from=CPU to=CPU
+[CPU] owner=0 job=3 event=EXECUTE phase=5 total=5 type=CPU duration=1
+[CPU] owner=1 job=6 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[SUBMISSION] owner=1 job=7 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=3 job=7 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=3 job=2 event=FREE reclaimer=3
+[CPU] owner=1 job=6 event=EXECUTE phase=2 total=5 type=CPU duration=1
+[CPU] owner=0 job=6 event=TRANSITION phase=2 total=5 from=CPU to=CPU
+[CPU] owner=1 job=7 event=EXECUTE phase=1 total=5 type=CPU duration=2
+[SUBMISSION] owner=0 job=7 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=0 job=1 event=FREE reclaimer=0
+[IO] owner=2 job=4 event=TRANSITION phase=2 total=5 from=IO to=CPU
+[IO] owner=1 job=5 event=EXECUTE phase=2 total=5 type=IO duration=2
+[CPU] owner=0 job=3 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[CPU] owner=3 job=7 event=EXECUTE phase=1 total=5 type=CPU duration=2
+[CPU] owner=0 job=5 event=TRANSITION phase=3 total=5 from=CPU to=IO
+[CPU] owner=2 job=7 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[CPU] owner=1 job=6 event=TRANSITION phase=2 total=5 from=CPU to=IO
+[CPU] owner=0 job=6 event=EXECUTE phase=3 total=5 type=CPU duration=1
+[CPU] owner=0 job=7 event=EXECUTE phase=1 total=5 type=CPU duration=3
+[CPU] owner=2 job=4 event=EXECUTE phase=3 total=5 type=CPU duration=1
+[CPU] owner=3 job=6 event=TRANSITION phase=2 total=5 from=CPU to=IO
+[IO] owner=2 job=5 event=TRANSITION phase=2 total=5 from=IO to=CPU
+[IO] owner=2 job=3 event=EXECUTE phase=3 total=5 type=IO duration=2
+[CPU] owner=2 job=5 event=EXECUTE phase=3 total=5 type=CPU duration=3
+[IO] owner=2 job=2 event=TRANSITION phase=4 total=5 from=IO to=CPU
+[IO] owner=1 job=2 event=EXECUTE phase=5 total=5 type=IO duration=1
+[CPU] owner=2 job=4 event=TRANSITION phase=3 total=5 from=CPU to=CPU
+[CPU] owner=0 job=6 event=TRANSITION phase=3 total=5 from=CPU to=IO
+[CPU] owner=2 job=4 event=EXECUTE phase=4 total=5 type=CPU duration=2
+[CPU] owner=2 job=2 event=EXECUTE phase=5 total=5 type=CPU duration=1
+[IO] owner=3 job=3 event=TRANSITION phase=3 total=5 from=IO to=IO
+[CPU] owner=1 job=7 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[IO] owner=3 job=5 event=EXECUTE phase=3 total=5 type=IO duration=1
+[IO] owner=1 job=5 event=TRANSITION phase=2 total=5 from=IO to=CPU
+[IO] owner=0 job=4 event=EXECUTE phase=3 total=5 type=IO duration=2
+[CPU] owner=1 job=5 event=EXECUTE phase=3 total=5 type=CPU duration=3
+[CPU] owner=1 job=4 event=TRANSITION phase=3 total=5 from=CPU to=IO
+[IO] owner=1 job=2 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=1 job=3 event=EXECUTE phase=5 total=5 type=IO duration=1
+[SUBMISSION] owner=1 job=8 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=1 job=2 event=FREE reclaimer=1
+[CPU] owner=1 job=8 event=EXECUTE phase=1 total=5 type=CPU duration=3
+[SUBMISSION] owner=2 job=8 event=SUBMIT phases=5 to=CPU
+[CPU] owner=2 job=6 event=TRANSITION phase=2 total=5 from=CPU to=CPU
+[CPU] owner=2 job=8 event=EXECUTE phase=1 total=5 type=CPU duration=1
+[CPU] owner=3 job=7 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[CPU] owner=2 job=6 event=EXECUTE phase=3 total=5 type=CPU duration=2
+[SUBMISSION] owner=3 job=8 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=0 job=8 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=0 job=3 event=FREE reclaimer=0
+[CPU] owner=2 job=2 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[CPU] owner=3 job=8 event=EXECUTE phase=1 total=5 type=CPU duration=1
+[IO] owner=2 job=3 event=TRANSITION phase=3 total=5 from=IO to=CPU
+[IO] owner=3 job=4 event=EXECUTE phase=3 total=5 type=IO duration=2
+[IO] owner=3 job=5 event=TRANSITION phase=3 total=5 from=IO to=IO
+[IO] owner=0 job=5 event=EXECUTE phase=4 total=5 type=IO duration=3
+[IO] owner=1 job=3 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=2 job=7 event=EXECUTE phase=2 total=5 type=IO duration=3
+[CPU] owner=0 job=7 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[CPU] owner=0 job=8 event=EXECUTE phase=1 total=5 type=CPU duration=2
+[CPU] owner=2 job=8 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[CPU] owner=2 job=4 event=TRANSITION phase=4 total=5 from=CPU to=CPU
+[CPU] owner=2 job=3 event=EXECUTE phase=4 total=5 type=CPU duration=1
+[CPU] owner=2 job=4 event=EXECUTE phase=5 total=5 type=CPU duration=3
+[CPU] owner=2 job=5 event=TRANSITION phase=3 total=5 from=CPU to=IO
+[IO] owner=0 job=4 event=TRANSITION phase=3 total=5 from=IO to=CPU
+[IO] owner=1 job=6 event=EXECUTE phase=3 total=5 type=IO duration=3
+[CPU] owner=0 job=4 event=EXECUTE phase=4 total=5 type=CPU duration=2
+[CPU] owner=3 job=8 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[CPU] owner=2 job=6 event=TRANSITION phase=3 total=5 from=CPU to=IO
+[CPU] owner=1 job=5 event=TRANSITION phase=3 total=5 from=CPU to=IO
+[CPU] owner=2 job=3 event=TRANSITION phase=4 total=5 from=CPU to=CPU
+[CPU] owner=2 job=3 event=EXECUTE phase=5 total=5 type=CPU duration=1
+[IO] owner=3 job=4 event=TRANSITION phase=3 total=5 from=IO to=IO
+[IO] owner=3 job=6 event=EXECUTE phase=3 total=5 type=IO duration=1
+[SUBMISSION] owner=2 job=9 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=2 job=2 event=FREE reclaimer=2
+[CPU] owner=2 job=9 event=EXECUTE phase=1 total=5 type=CPU duration=1
+[SUBMISSION] owner=1 job=9 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=1 job=3 event=FREE reclaimer=1
+[CPU] owner=1 job=9 event=EXECUTE phase=1 total=5 type=CPU duration=3
+[CPU] owner=1 job=8 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[CPU] owner=0 job=8 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[SUBMISSION] owner=0 job=9 event=SUBMIT phases=5 to=CPU
+[CPU] owner=0 job=9 event=EXECUTE phase=1 total=5 type=CPU duration=2
+[SUBMISSION] owner=3 job=9 event=SUBMIT phases=5 to=CPU
+[CPU] owner=3 job=9 event=EXECUTE phase=1 total=5 type=CPU duration=2
+[CPU] owner=2 job=3 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[CPU] owner=0 job=4 event=TRANSITION phase=4 total=5 from=CPU to=CPU
+[CPU] owner=0 job=4 event=EXECUTE phase=5 total=5 type=CPU duration=3
+[IO] owner=0 job=5 event=TRANSITION phase=4 total=5 from=IO to=CPU
+[IO] owner=0 job=6 event=EXECUTE phase=4 total=5 type=IO duration=2
+[CPU] owner=0 job=5 event=EXECUTE phase=5 total=5 type=CPU duration=2
+[IO] owner=3 job=6 event=TRANSITION phase=3 total=5 from=IO to=CPU
+[CPU] owner=3 job=6 event=EXECUTE phase=4 total=5 type=CPU duration=2
+[IO] owner=3 job=3 event=EXECUTE phase=4 total=5 type=IO duration=2
+[IO] owner=2 job=7 event=TRANSITION phase=2 total=5 from=IO to=IO
+[IO] owner=1 job=7 event=EXECUTE phase=2 total=5 type=IO duration=3
+[CPU] owner=2 job=9 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[CPU] owner=2 job=4 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[IO] owner=1 job=6 event=TRANSITION phase=3 total=5 from=IO to=CPU
+[IO] owner=1 job=4 event=EXECUTE phase=4 total=5 type=IO duration=2
+[CPU] owner=1 job=6 event=EXECUTE phase=4 total=5 type=CPU duration=2
+[CPU] owner=0 job=9 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[CPU] owner=3 job=9 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[CPU] owner=3 job=9 event=EXECUTE phase=2 total=5 type=CPU duration=3
+[IO] owner=0 job=6 event=TRANSITION phase=4 total=5 from=IO to=CPU
+[IO] owner=3 job=7 event=EXECUTE phase=2 total=5 type=IO duration=1
+[CPU] owner=0 job=6 event=EXECUTE phase=5 total=5 type=CPU duration=1
+[CPU] owner=0 job=5 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[CPU] owner=3 job=6 event=TRANSITION phase=4 total=5 from=CPU to=CPU
+[CPU] owner=3 job=6 event=EXECUTE phase=5 total=5 type=CPU duration=2
+[IO] owner=3 job=3 event=TRANSITION phase=4 total=5 from=IO to=CPU
+[IO] owner=3 job=5 event=EXECUTE phase=4 total=5 type=IO duration=2
+[CPU] owner=3 job=3 event=EXECUTE phase=5 total=5 type=CPU duration=3
+[CPU] owner=1 job=9 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[CPU] owner=1 job=9 event=EXECUTE phase=2 total=5 type=CPU duration=2
+[SUBMISSION] owner=2 job=10 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=2 job=3 event=FREE reclaimer=2
+[SUBMISSION] owner=2 job=4 event=FREE reclaimer=2
+[CPU] owner=2 job=10 event=EXECUTE phase=1 total=5 type=CPU duration=1
+[SUBMISSION] owner=1 job=10 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=0 job=10 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=0 job=5 event=FREE reclaimer=0
+[SUBMISSION] owner=3 job=10 event=SUBMIT phases=5 to=CPU
+[CPU] owner=0 job=4 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[CPU] owner=1 job=10 event=EXECUTE phase=1 total=5 type=CPU duration=1
+[CPU] owner=1 job=6 event=TRANSITION phase=4 total=5 from=CPU to=IO
+[CPU] owner=0 job=10 event=EXECUTE phase=1 total=5 type=CPU duration=1
+[IO] owner=1 job=4 event=TRANSITION phase=4 total=5 from=IO to=IO
+[IO] owner=0 job=7 event=EXECUTE phase=2 total=5 type=IO duration=2
+[CPU] owner=0 job=6 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[CPU] owner=3 job=10 event=EXECUTE phase=1 total=5 type=CPU duration=1
+[IO] owner=3 job=7 event=TRANSITION phase=2 total=5 from=IO to=IO
+[IO] owner=2 job=8 event=EXECUTE phase=2 total=5 type=IO duration=3
+[IO] owner=1 job=7 event=TRANSITION phase=2 total=5 from=IO to=CPU
+[IO] owner=2 job=5 event=EXECUTE phase=4 total=5 type=IO duration=3
+[CPU] owner=2 job=10 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[CPU] owner=1 job=7 event=EXECUTE phase=3 total=5 type=CPU duration=1
+[CPU] owner=1 job=10 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[CPU] owner=0 job=10 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[CPU] owner=1 job=10 event=EXECUTE phase=2 total=5 type=CPU duration=2
+[CPU] owner=3 job=6 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[CPU] owner=3 job=10 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[IO] owner=3 job=5 event=TRANSITION phase=4 total=5 from=IO to=CPU
+[IO] owner=3 job=8 event=EXECUTE phase=2 total=5 type=IO duration=2
+[CPU] owner=3 job=5 event=EXECUTE phase=5 total=5 type=CPU duration=1
+[CPU] owner=1 job=9 event=TRANSITION phase=2 total=5 from=CPU to=IO
+[CPU] owner=1 job=7 event=TRANSITION phase=3 total=5 from=CPU to=IO
+[CPU] owner=3 job=9 event=TRANSITION phase=2 total=5 from=CPU to=IO
+[IO] owner=0 job=7 event=TRANSITION phase=2 total=5 from=IO to=IO
+[IO] owner=2 job=6 event=EXECUTE phase=4 total=5 type=IO duration=2
+[CPU] owner=3 job=3 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[CPU] owner=3 job=5 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[SUBMISSION] owner=2 job=11 event=SUBMIT phases=5 to=CPU
+[CPU] owner=2 job=11 event=EXECUTE phase=1 total=5 type=CPU duration=3
+[SUBMISSION] owner=1 job=11 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=0 job=11 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=0 job=4 event=FREE reclaimer=0
+[SUBMISSION] owner=0 job=6 event=FREE reclaimer=0
+[CPU] owner=1 job=11 event=EXECUTE phase=1 total=5 type=CPU duration=1
+[CPU] owner=0 job=11 event=EXECUTE phase=1 total=5 type=CPU duration=1
+[SUBMISSION] owner=3 job=11 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=3 job=6 event=FREE reclaimer=3
+[SUBMISSION] owner=3 job=3 event=FREE reclaimer=3
+[SUBMISSION] owner=3 job=5 event=FREE reclaimer=3
+[CPU] owner=3 job=11 event=EXECUTE phase=1 total=5 type=CPU duration=3
+[CPU] owner=1 job=10 event=TRANSITION phase=2 total=5 from=CPU to=IO
+[IO] owner=2 job=8 event=TRANSITION phase=2 total=5 from=IO to=IO
+[IO] owner=1 job=5 event=EXECUTE phase=4 total=5 type=IO duration=2
+[IO] owner=2 job=5 event=TRANSITION phase=4 total=5 from=IO to=CPU
+[IO] owner=3 job=4 event=EXECUTE phase=4 total=5 type=IO duration=3
+[CPU] owner=2 job=5 event=EXECUTE phase=5 total=5 type=CPU duration=1
+[IO] owner=3 job=8 event=TRANSITION phase=2 total=5 from=IO to=IO
+[IO] owner=1 job=8 event=EXECUTE phase=2 total=5 type=IO duration=3
+[CPU] owner=1 job=11 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[CPU] owner=0 job=11 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[IO] owner=2 job=6 event=TRANSITION phase=4 total=5 from=IO to=IO
+[IO] owner=0 job=8 event=EXECUTE phase=2 total=5 type=IO duration=1
+[CPU] owner=2 job=5 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[IO] owner=0 job=8 event=TRANSITION phase=2 total=5 from=IO to=CPU
+[IO] owner=2 job=7 event=EXECUTE phase=3 total=5 type=IO duration=1
+[CPU] owner=0 job=8 event=EXECUTE phase=3 total=5 type=CPU duration=3
+[IO] owner=1 job=5 event=TRANSITION phase=4 total=5 from=IO to=CPU
+[CPU] owner=1 job=5 event=EXECUTE phase=5 total=5 type=CPU duration=3
+[IO] owner=2 job=9 event=EXECUTE phase=2 total=5 type=IO duration=2
+[CPU] owner=2 job=11 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[SUBMISSION] owner=2 job=12 event=SUBMIT phases=5 to=CPU
+[CPU] owner=2 job=11 event=EXECUTE phase=2 total=5 type=CPU duration=3
+[SUBMISSION] owner=2 job=5 event=FREE reclaimer=2
+[CPU] owner=2 job=12 event=EXECUTE phase=1 total=5 type=CPU duration=3
+[SUBMISSION] owner=1 job=12 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=0 job=12 event=SUBMIT phases=5 to=CPU
+[CPU] owner=1 job=12 event=EXECUTE phase=1 total=5 type=CPU duration=3
+[CPU] owner=0 job=12 event=EXECUTE phase=1 total=5 type=CPU duration=1
+[CPU] owner=3 job=11 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[SUBMISSION] owner=3 job=12 event=SUBMIT phases=5 to=CPU
+[CPU] owner=3 job=11 event=EXECUTE phase=2 total=5 type=CPU duration=3
+[CPU] owner=3 job=12 event=EXECUTE phase=1 total=5 type=CPU duration=2
+[IO] owner=3 job=4 event=TRANSITION phase=4 total=5 from=IO to=IO
+[IO] owner=0 job=9 event=EXECUTE phase=2 total=5 type=IO duration=2
+[IO] owner=2 job=7 event=TRANSITION phase=3 total=5 from=IO to=CPU
+[IO] owner=1 job=6 event=EXECUTE phase=5 total=5 type=IO duration=3
+[IO] owner=1 job=8 event=TRANSITION phase=2 total=5 from=IO to=CPU
+[IO] owner=1 job=4 event=EXECUTE phase=5 total=5 type=IO duration=1
+[CPU] owner=0 job=12 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[CPU] owner=2 job=7 event=EXECUTE phase=4 total=5 type=CPU duration=1
+[IO] owner=2 job=9 event=TRANSITION phase=2 total=5 from=IO to=IO
+[IO] owner=3 job=7 event=EXECUTE phase=3 total=5 type=IO duration=1
+[IO] owner=1 job=4 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=2 job=10 event=EXECUTE phase=2 total=5 type=IO duration=3
+[CPU] owner=2 job=7 event=TRANSITION phase=4 total=5 from=CPU to=IO
+[CPU] owner=1 job=8 event=EXECUTE phase=3 total=5 type=CPU duration=1
+[CPU] owner=3 job=12 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[CPU] owner=0 job=12 event=EXECUTE phase=2 total=5 type=CPU duration=3
+[CPU] owner=0 job=8 event=TRANSITION phase=3 total=5 from=CPU to=CPU
+[CPU] owner=0 job=8 event=EXECUTE phase=4 total=5 type=CPU duration=3
+[IO] owner=0 job=9 event=TRANSITION phase=2 total=5 from=IO to=IO
+[IO] owner=0 job=10 event=EXECUTE phase=2 total=5 type=IO duration=3
+[CPU] owner=1 job=5 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[IO] owner=3 job=7 event=TRANSITION phase=3 total=5 from=IO to=IO
+[IO] owner=3 job=10 event=EXECUTE phase=2 total=5 type=IO duration=2
+[CPU] owner=2 job=12 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[SUBMISSION] owner=2 job=13 event=SUBMIT phases=5 to=CPU
+[CPU] owner=2 job=11 event=TRANSITION phase=2 total=5 from=CPU to=IO
+[CPU] owner=2 job=13 event=EXECUTE phase=1 total=5 type=CPU duration=1
+[CPU] owner=1 job=12 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[SUBMISSION] owner=1 job=13 event=SUBMIT phases=5 to=CPU
+[CPU] owner=1 job=12 event=EXECUTE phase=2 total=5 type=CPU duration=1
+[SUBMISSION] owner=0 job=13 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=1 job=4 event=FREE reclaimer=1
+[CPU] owner=1 job=13 event=EXECUTE phase=1 total=5 type=CPU duration=3
+[CPU] owner=0 job=13 event=EXECUTE phase=1 total=5 type=CPU duration=2
+[CPU] owner=3 job=11 event=TRANSITION phase=2 total=5 from=CPU to=IO
+[SUBMISSION] owner=3 job=13 event=SUBMIT phases=5 to=CPU
+[CPU] owner=3 job=13 event=EXECUTE phase=1 total=5 type=CPU duration=2
+[CPU] owner=1 job=8 event=TRANSITION phase=3 total=5 from=CPU to=CPU
+[CPU] owner=1 job=8 event=EXECUTE phase=4 total=5 type=CPU duration=1
+[IO] owner=1 job=6 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=1 job=9 event=EXECUTE phase=3 total=5 type=IO duration=1
+[CPU] owner=2 job=13 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[CPU] owner=2 job=13 event=EXECUTE phase=2 total=5 type=CPU duration=1
+[CPU] owner=1 job=12 event=TRANSITION phase=2 total=5 from=CPU to=IO
+[CPU] owner=1 job=8 event=TRANSITION phase=4 total=5 from=CPU to=IO
+[IO] owner=1 job=9 event=TRANSITION phase=3 total=5 from=IO to=IO
+[IO] owner=1 job=7 event=EXECUTE phase=4 total=5 type=IO duration=3
+[IO] owner=2 job=10 event=TRANSITION phase=2 total=5 from=IO to=IO
+[IO] owner=3 job=9 event=EXECUTE phase=3 total=5 type=IO duration=1
+[IO] owner=3 job=10 event=TRANSITION phase=2 total=5 from=IO to=CPU
+[IO] owner=0 job=7 event=EXECUTE phase=3 total=5 type=IO duration=1
+[CPU] owner=3 job=10 event=EXECUTE phase=3 total=5 type=CPU duration=2
+[CPU] owner=2 job=13 event=TRANSITION phase=2 total=5 from=CPU to=CPU
+[CPU] owner=2 job=13 event=EXECUTE phase=3 total=5 type=CPU duration=1
+[CPU] owner=0 job=13 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[CPU] owner=0 job=13 event=EXECUTE phase=2 total=5 type=CPU duration=3
+[CPU] owner=3 job=13 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[CPU] owner=3 job=13 event=EXECUTE phase=2 total=5 type=CPU duration=3
+[CPU] owner=0 job=12 event=TRANSITION phase=2 total=5 from=CPU to=IO
+[CPU] owner=0 job=8 event=TRANSITION phase=4 total=5 from=CPU to=IO
+[IO] owner=0 job=10 event=TRANSITION phase=2 total=5 from=IO to=CPU
+[IO] owner=1 job=10 event=EXECUTE phase=3 total=5 type=IO duration=3
+[CPU] owner=0 job=10 event=EXECUTE phase=3 total=5 type=CPU duration=1
+[IO] owner=3 job=9 event=TRANSITION phase=3 total=5 from=IO to=CPU
+[IO] owner=0 job=7 event=TRANSITION phase=3 total=5 from=IO to=CPU
+[IO] owner=2 job=8 event=EXECUTE phase=3 total=5 type=IO duration=2
+[IO] owner=3 job=8 event=EXECUTE phase=3 total=5 type=IO duration=3
+[CPU] owner=3 job=9 event=EXECUTE phase=4 total=5 type=CPU duration=1
+[CPU] owner=0 job=7 event=EXECUTE phase=4 total=5 type=CPU duration=2
+[SUBMISSION] owner=2 job=14 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=0 job=14 event=SUBMIT phases=5 to=CPU
+[CPU] owner=1 job=13 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[SUBMISSION] owner=1 job=14 event=SUBMIT phases=5 to=CPU
+[CPU] owner=2 job=14 event=EXECUTE phase=1 total=5 type=CPU duration=2
+[SUBMISSION] owner=1 job=5 event=FREE reclaimer=1
+[SUBMISSION] owner=1 job=6 event=FREE reclaimer=1
+[CPU] owner=2 job=13 event=TRANSITION phase=3 total=5 from=CPU to=CPU
+[CPU] owner=0 job=14 event=EXECUTE phase=1 total=5 type=CPU duration=3
+[SUBMISSION] owner=3 job=14 event=SUBMIT phases=5 to=CPU
+[CPU] owner=0 job=10 event=TRANSITION phase=3 total=5 from=CPU to=CPU
+[CPU] owner=1 job=14 event=EXECUTE phase=1 total=5 type=CPU duration=1
+[CPU] owner=3 job=10 event=TRANSITION phase=3 total=5 from=CPU to=IO
+[CPU] owner=2 job=13 event=EXECUTE phase=4 total=5 type=CPU duration=3
+[CPU] owner=3 job=9 event=TRANSITION phase=4 total=5 from=CPU to=IO
+[CPU] owner=3 job=14 event=EXECUTE phase=1 total=5 type=CPU duration=3
+[IO] owner=1 job=7 event=TRANSITION phase=4 total=5 from=IO to=IO
+[IO] owner=1 job=11 event=EXECUTE phase=2 total=5 type=IO duration=1
+[CPU] owner=1 job=14 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[CPU] owner=0 job=10 event=EXECUTE phase=4 total=5 type=CPU duration=2
+[IO] owner=2 job=8 event=TRANSITION phase=3 total=5 from=IO to=CPU
+[IO] owner=0 job=11 event=EXECUTE phase=2 total=5 type=IO duration=1
+[CPU] owner=0 job=7 event=TRANSITION phase=4 total=5 from=CPU to=CPU
+[CPU] owner=1 job=14 event=EXECUTE phase=2 total=5 type=CPU duration=3
+[CPU] owner=0 job=13 event=TRANSITION phase=2 total=5 from=CPU to=CPU
+[CPU] owner=2 job=8 event=EXECUTE phase=4 total=5 type=CPU duration=2
+[CPU] owner=2 job=14 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[CPU] owner=0 job=7 event=EXECUTE phase=5 total=5 type=CPU duration=2
+[CPU] owner=3 job=13 event=TRANSITION phase=2 total=5 from=CPU to=CPU
+[CPU] owner=0 job=13 event=EXECUTE phase=3 total=5 type=CPU duration=2
+[IO] owner=1 job=11 event=TRANSITION phase=2 total=5 from=IO to=CPU
+[IO] owner=1 job=10 event=TRANSITION phase=3 total=5 from=IO to=IO
+[IO] owner=2 job=6 event=EXECUTE phase=5 total=5 type=IO duration=3
+[IO] owner=3 job=4 event=EXECUTE phase=5 total=5 type=IO duration=1
+[IO] owner=3 job=8 event=TRANSITION phase=3 total=5 from=IO to=CPU
+[IO] owner=2 job=9 event=EXECUTE phase=3 total=5 type=IO duration=3
+[IO] owner=0 job=11 event=TRANSITION phase=2 total=5 from=IO to=IO
+[IO] owner=2 job=7 event=EXECUTE phase=5 total=5 type=IO duration=3
+[SUBMISSION] owner=2 job=15 event=SUBMIT phases=5 to=CPU
+[CPU] owner=0 job=14 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[SUBMISSION] owner=0 job=15 event=SUBMIT phases=5 to=CPU
+[CPU] owner=2 job=14 event=EXECUTE phase=2 total=5 type=CPU duration=1
+[SUBMISSION] owner=1 job=15 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=3 job=15 event=SUBMIT phases=5 to=CPU
+[IO] owner=3 job=4 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[CPU] owner=0 job=10 event=TRANSITION phase=4 total=5 from=CPU to=IO
+[IO] owner=3 job=12 event=EXECUTE phase=2 total=5 type=IO duration=3
+[CPU] owner=3 job=13 event=EXECUTE phase=3 total=5 type=CPU duration=1
+[CPU] owner=2 job=13 event=TRANSITION phase=4 total=5 from=CPU to=IO
+[CPU] owner=1 job=11 event=EXECUTE phase=3 total=5 type=CPU duration=2
+[CPU] owner=3 job=14 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[CPU] owner=3 job=8 event=EXECUTE phase=4 total=5 type=CPU duration=3
+[CPU] owner=2 job=8 event=TRANSITION phase=4 total=5 from=CPU to=IO
+[CPU] owner=2 job=15 event=EXECUTE phase=1 total=5 type=CPU duration=3
+[CPU] owner=2 job=14 event=TRANSITION phase=2 total=5 from=CPU to=CPU
+[CPU] owner=0 job=14 event=EXECUTE phase=2 total=5 type=CPU duration=2
+[CPU] owner=0 job=7 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[CPU] owner=0 job=15 event=EXECUTE phase=1 total=5 type=CPU duration=1
+[CPU] owner=0 job=13 event=TRANSITION phase=3 total=5 from=CPU to=CPU
+[CPU] owner=1 job=15 event=EXECUTE phase=1 total=5 type=CPU duration=1
+[CPU] owner=3 job=13 event=TRANSITION phase=3 total=5 from=CPU to=CPU
+[CPU] owner=3 job=15 event=EXECUTE phase=1 total=5 type=CPU duration=3
+[CPU] owner=1 job=14 event=TRANSITION phase=2 total=5 from=CPU to=CPU
+[CPU] owner=3 job=14 event=EXECUTE phase=2 total=5 type=CPU duration=2
+[CPU] owner=0 job=15 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[CPU] owner=2 job=14 event=EXECUTE phase=3 total=5 type=CPU duration=2
+[CPU] owner=1 job=15 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[CPU] owner=0 job=13 event=EXECUTE phase=4 total=5 type=CPU duration=2
+[IO] owner=2 job=6 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=0 job=9 event=EXECUTE phase=3 total=5 type=IO duration=3
+[IO] owner=2 job=9 event=TRANSITION phase=3 total=5 from=IO to=IO
+[IO] owner=3 job=7 event=EXECUTE phase=4 total=5 type=IO duration=2
+[CPU] owner=1 job=11 event=TRANSITION phase=3 total=5 from=CPU to=CPU
+[CPU] owner=3 job=13 event=EXECUTE phase=4 total=5 type=CPU duration=1
+[IO] owner=2 job=7 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=2 job=12 event=EXECUTE phase=2 total=5 type=IO duration=2
+[SUBMISSION] owner=2 job=16 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=2 job=6 event=FREE reclaimer=2
+[SUBMISSION] owner=2 job=7 event=FREE reclaimer=2
+[SUBMISSION] owner=1 job=16 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=0 job=16 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=0 job=7 event=FREE reclaimer=0
+[SUBMISSION] owner=3 job=16 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=3 job=4 event=FREE reclaimer=3
+[CPU] owner=0 job=14 event=TRANSITION phase=2 total=5 from=CPU to=CPU
+[CPU] owner=1 job=14 event=EXECUTE phase=3 total=5 type=CPU duration=2
+[IO] owner=3 job=12 event=TRANSITION phase=2 total=5 from=IO to=CPU
+[IO] owner=2 job=11 event=EXECUTE phase=3 total=5 type=IO duration=1
+[CPU] owner=3 job=14 event=TRANSITION phase=2 total=5 from=CPU to=IO
+[CPU] owner=1 job=15 event=EXECUTE phase=2 total=5 type=CPU duration=3
+[CPU] owner=3 job=13 event=TRANSITION phase=4 total=5 from=CPU to=CPU
+[CPU] owner=1 job=11 event=EXECUTE phase=4 total=5 type=CPU duration=1
+[CPU] owner=3 job=8 event=TRANSITION phase=4 total=5 from=CPU to=IO
+[CPU] owner=2 job=16 event=EXECUTE phase=1 total=5 type=CPU duration=2
+[CPU] owner=2 job=15 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[CPU] owner=1 job=16 event=EXECUTE phase=1 total=5 type=CPU duration=2
+[CPU] owner=2 job=14 event=TRANSITION phase=3 total=5 from=CPU to=CPU
+[CPU] owner=0 job=16 event=EXECUTE phase=1 total=5 type=CPU duration=2
+[CPU] owner=0 job=13 event=TRANSITION phase=4 total=5 from=CPU to=IO
+[CPU] owner=3 job=16 event=EXECUTE phase=1 total=5 type=CPU duration=2
+[CPU] owner=3 job=15 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[CPU] owner=0 job=14 event=EXECUTE phase=3 total=5 type=CPU duration=2
+[IO] owner=2 job=11 event=TRANSITION phase=3 total=5 from=IO to=IO
+[IO] owner=3 job=11 event=EXECUTE phase=3 total=5 type=IO duration=3
+[IO] owner=3 job=7 event=TRANSITION phase=4 total=5 from=IO to=CPU
+[IO] owner=1 job=12 event=EXECUTE phase=3 total=5 type=IO duration=1
+[IO] owner=2 job=12 event=TRANSITION phase=2 total=5 from=IO to=IO
+[IO] owner=1 job=8 event=EXECUTE phase=5 total=5 type=IO duration=3
+[CPU] owner=1 job=11 event=TRANSITION phase=4 total=5 from=CPU to=IO
+[CPU] owner=3 job=12 event=EXECUTE phase=3 total=5 type=CPU duration=1
+[CPU] owner=1 job=14 event=TRANSITION phase=3 total=5 from=CPU to=IO
+[CPU] owner=3 job=13 event=EXECUTE phase=5 total=5 type=CPU duration=2
+[IO] owner=0 job=9 event=TRANSITION phase=3 total=5 from=IO to=IO
+[IO] owner=1 job=9 event=EXECUTE phase=4 total=5 type=IO duration=1
+[IO] owner=1 job=12 event=TRANSITION phase=3 total=5 from=IO to=IO
+[IO] owner=2 job=10 event=EXECUTE phase=3 total=5 type=IO duration=3
+[CPU] owner=2 job=16 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[CPU] owner=2 job=15 event=EXECUTE phase=2 total=5 type=CPU duration=1
+[CPU] owner=3 job=12 event=TRANSITION phase=3 total=5 from=CPU to=IO
+[CPU] owner=2 job=14 event=EXECUTE phase=4 total=5 type=CPU duration=1
+[SUBMISSION] owner=2 job=17 event=SUBMIT phases=5 to=CPU
+[CPU] owner=1 job=16 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[SUBMISSION] owner=1 job=17 event=SUBMIT phases=5 to=CPU
+[CPU] owner=3 job=7 event=EXECUTE phase=5 total=5 type=CPU duration=1
+[SUBMISSION] owner=0 job=17 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=3 job=17 event=SUBMIT phases=5 to=CPU
+[CPU] owner=0 job=16 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[CPU] owner=2 job=17 event=EXECUTE phase=1 total=5 type=CPU duration=1
+[CPU] owner=3 job=16 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[CPU] owner=1 job=16 event=EXECUTE phase=2 total=5 type=CPU duration=2
+[IO] owner=1 job=9 event=TRANSITION phase=4 total=5 from=IO to=IO
+[IO] owner=0 job=12 event=EXECUTE phase=3 total=5 type=IO duration=3
+[CPU] owner=0 job=14 event=TRANSITION phase=3 total=5 from=CPU to=IO
+[CPU] owner=1 job=17 event=EXECUTE phase=1 total=5 type=CPU duration=1
+[CPU] owner=1 job=15 event=TRANSITION phase=2 total=5 from=CPU to=IO
+[CPU] owner=0 job=17 event=EXECUTE phase=1 total=5 type=CPU duration=1
+[CPU] owner=2 job=15 event=TRANSITION phase=2 total=5 from=CPU to=CPU
+[CPU] owner=3 job=17 event=EXECUTE phase=1 total=5 type=CPU duration=1
+[CPU] owner=2 job=14 event=TRANSITION phase=4 total=5 from=CPU to=CPU
+[CPU] owner=0 job=16 event=EXECUTE phase=2 total=5 type=CPU duration=3
+[CPU] owner=3 job=7 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[CPU] owner=2 job=15 event=EXECUTE phase=3 total=5 type=CPU duration=2
+[CPU] owner=3 job=13 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[CPU] owner=2 job=14 event=EXECUTE phase=5 total=5 type=CPU duration=3
+[CPU] owner=2 job=17 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[CPU] owner=2 job=17 event=EXECUTE phase=2 total=5 type=CPU duration=3
+[IO] owner=3 job=11 event=TRANSITION phase=3 total=5 from=IO to=CPU
+[IO] owner=0 job=8 event=EXECUTE phase=5 total=5 type=IO duration=1
+[CPU] owner=1 job=17 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[CPU] owner=3 job=11 event=EXECUTE phase=4 total=5 type=CPU duration=1
+[IO] owner=1 job=8 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=1 job=13 event=EXECUTE phase=2 total=5 type=IO duration=2
+[CPU] owner=0 job=17 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[CPU] owner=1 job=17 event=EXECUTE phase=2 total=5 type=CPU duration=1
+[CPU] owner=3 job=17 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[CPU] owner=0 job=17 event=EXECUTE phase=2 total=5 type=CPU duration=3
+[CPU] owner=1 job=16 event=TRANSITION phase=2 total=5 from=CPU to=IO
+[IO] owner=0 job=8 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=3 job=10 event=EXECUTE phase=4 total=5 type=IO duration=1
+[CPU] owner=3 job=11 event=TRANSITION phase=4 total=5 from=CPU to=IO
+[IO] owner=2 job=10 event=TRANSITION phase=3 total=5 from=IO to=CPU
+[IO] owner=3 job=9 event=EXECUTE phase=5 total=5 type=IO duration=1
+[CPU] owner=2 job=10 event=EXECUTE phase=4 total=5 type=CPU duration=3
+[CPU] owner=1 job=17 event=TRANSITION phase=2 total=5 from=CPU to=CPU
+[CPU] owner=1 job=17 event=EXECUTE phase=3 total=5 type=CPU duration=1
+[SUBMISSION] owner=2 job=18 event=SUBMIT phases=5 to=CPU
+[CPU] owner=2 job=18 event=EXECUTE phase=1 total=5 type=CPU duration=3
+[CPU] owner=2 job=15 event=TRANSITION phase=3 total=5 from=CPU to=IO
+[SUBMISSION] owner=1 job=18 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=0 job=18 event=SUBMIT phases=5 to=CPU
+[CPU] owner=1 job=18 event=EXECUTE phase=1 total=5 type=CPU duration=2
+[SUBMISSION] owner=1 job=8 event=FREE reclaimer=1
+[SUBMISSION] owner=0 job=8 event=FREE reclaimer=0
+[SUBMISSION] owner=3 job=18 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=3 job=7 event=FREE reclaimer=3
+[SUBMISSION] owner=3 job=13 event=FREE reclaimer=3
+[IO] owner=0 job=12 event=TRANSITION phase=3 total=5 from=IO to=IO
+[IO] owner=1 job=7 event=EXECUTE phase=5 total=5 type=IO duration=3
+[IO] owner=3 job=10 event=TRANSITION phase=4 total=5 from=IO to=IO
+[IO] owner=1 job=13 event=TRANSITION phase=2 total=5 from=IO to=CPU
+[IO] owner=1 job=10 event=EXECUTE phase=4 total=5 type=IO duration=3
+[IO] owner=0 job=11 event=EXECUTE phase=3 total=5 type=IO duration=3
+[IO] owner=3 job=9 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=0 job=10 event=EXECUTE phase=5 total=5 type=IO duration=3
+[CPU] owner=0 job=16 event=TRANSITION phase=2 total=5 from=CPU to=IO
+[CPU] owner=0 job=18 event=EXECUTE phase=1 total=5 type=CPU duration=3
+[CPU] owner=1 job=17 event=TRANSITION phase=3 total=5 from=CPU to=IO
+[CPU] owner=3 job=18 event=EXECUTE phase=1 total=5 type=CPU duration=2
+[CPU] owner=2 job=14 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[CPU] owner=1 job=13 event=EXECUTE phase=3 total=5 type=CPU duration=3
+[CPU] owner=2 job=17 event=TRANSITION phase=2 total=5 from=CPU to=IO
+[CPU] owner=0 job=17 event=TRANSITION phase=2 total=5 from=CPU to=IO
+[CPU] owner=1 job=18 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[CPU] owner=1 job=18 event=EXECUTE phase=2 total=5 type=CPU duration=1
+[CPU] owner=2 job=10 event=TRANSITION phase=4 total=5 from=CPU to=IO
+[CPU] owner=3 job=18 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[CPU] owner=3 job=18 event=EXECUTE phase=2 total=5 type=CPU duration=1
+[CPU] owner=2 job=18 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[SUBMISSION] owner=2 job=19 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=2 job=14 event=FREE reclaimer=2
+[CPU] owner=2 job=18 event=EXECUTE phase=2 total=5 type=CPU duration=1
+[CPU] owner=2 job=19 event=EXECUTE phase=1 total=5 type=CPU duration=2
+[SUBMISSION] owner=1 job=19 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=3 job=19 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=3 job=9 event=FREE reclaimer=3
+[CPU] owner=1 job=19 event=EXECUTE phase=1 total=5 type=CPU duration=3
+[CPU] owner=3 job=19 event=EXECUTE phase=1 total=5 type=CPU duration=1
+[CPU] owner=1 job=18 event=TRANSITION phase=2 total=5 from=CPU to=IO
+[SUBMISSION] owner=0 job=19 event=SUBMIT phases=5 to=CPU
+[CPU] owner=0 job=19 event=EXECUTE phase=1 total=5 type=CPU duration=1
+[IO] owner=1 job=7 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=2 job=13 event=EXECUTE phase=5 total=5 type=IO duration=2
+[IO] owner=0 job=11 event=TRANSITION phase=3 total=5 from=IO to=IO
+[IO] owner=2 job=8 event=EXECUTE phase=5 total=5 type=IO duration=2
+[IO] owner=1 job=10 event=TRANSITION phase=4 total=5 from=IO to=IO
+[IO] owner=0 job=15 event=EXECUTE phase=2 total=5 type=IO duration=2
+[IO] owner=0 job=10 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=2 job=9 event=EXECUTE phase=4 total=5 type=IO duration=2
+[CPU] owner=0 job=18 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[CPU] owner=0 job=18 event=EXECUTE phase=2 total=5 type=CPU duration=1
+[CPU] owner=3 job=18 event=TRANSITION phase=2 total=5 from=CPU to=IO
+[CPU] owner=2 job=18 event=TRANSITION phase=2 total=5 from=CPU to=CPU
+[CPU] owner=2 job=18 event=EXECUTE phase=3 total=5 type=CPU duration=3
+[CPU] owner=3 job=19 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[CPU] owner=3 job=19 event=EXECUTE phase=2 total=5 type=CPU duration=1
+[CPU] owner=0 job=19 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[CPU] owner=1 job=13 event=TRANSITION phase=3 total=5 from=CPU to=CPU
+[CPU] owner=1 job=13 event=EXECUTE phase=4 total=5 type=CPU duration=3
+[CPU] owner=0 job=18 event=TRANSITION phase=2 total=5 from=CPU to=CPU
+[CPU] owner=0 job=18 event=EXECUTE phase=3 total=5 type=CPU duration=1
+[CPU] owner=2 job=19 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[CPU] owner=3 job=19 event=TRANSITION phase=2 total=5 from=CPU to=CPU
+[CPU] owner=3 job=19 event=EXECUTE phase=3 total=5 type=CPU duration=1
+[IO] owner=2 job=13 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=3 job=14 event=EXECUTE phase=3 total=5 type=IO duration=2
+[IO] owner=2 job=8 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=3 job=8 event=EXECUTE phase=5 total=5 type=IO duration=1
+[IO] owner=0 job=15 event=TRANSITION phase=2 total=5 from=IO to=IO
+[IO] owner=0 job=13 event=EXECUTE phase=5 total=5 type=IO duration=1
+[IO] owner=2 job=9 event=TRANSITION phase=4 total=5 from=IO to=IO
+[IO] owner=3 job=15 event=EXECUTE phase=2 total=5 type=IO duration=2
+[CPU] owner=0 job=18 event=TRANSITION phase=3 total=5 from=CPU to=CPU
+[CPU] owner=0 job=18 event=EXECUTE phase=4 total=5 type=CPU duration=2
+[SUBMISSION] owner=2 job=20 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=2 job=13 event=FREE reclaimer=2
+[SUBMISSION] owner=2 job=8 event=FREE reclaimer=2
+[CPU] owner=2 job=20 event=EXECUTE phase=1 total=5 type=CPU duration=3
+[SUBMISSION] owner=3 job=20 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=1 job=20 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=1 job=7 event=FREE reclaimer=1
+[CPU] owner=1 job=20 event=EXECUTE phase=1 total=5 type=CPU duration=3
+[CPU] owner=1 job=19 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[CPU] owner=1 job=19 event=EXECUTE phase=2 total=5 type=CPU duration=1
+[CPU] owner=3 job=20 event=EXECUTE phase=1 total=5 type=CPU duration=1
+[SUBMISSION] owner=0 job=20 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=0 job=10 event=FREE reclaimer=0
+[CPU] owner=3 job=19 event=TRANSITION phase=3 total=5 from=CPU to=IO
+[CPU] owner=0 job=20 event=EXECUTE phase=1 total=5 type=CPU duration=2
+[IO] owner=3 job=8 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=2 job=11 event=EXECUTE phase=4 total=5 type=IO duration=3
+[IO] owner=0 job=13 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=2 job=12 event=EXECUTE phase=3 total=5 type=IO duration=3
+[CPU] owner=2 job=18 event=TRANSITION phase=3 total=5 from=CPU to=CPU
+[CPU] owner=2 job=18 event=EXECUTE phase=4 total=5 type=CPU duration=2
+[CPU] owner=3 job=20 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[CPU] owner=1 job=19 event=TRANSITION phase=2 total=5 from=CPU to=CPU
+[CPU] owner=1 job=19 event=EXECUTE phase=3 total=5 type=CPU duration=3
+[CPU] owner=1 job=13 event=TRANSITION phase=4 total=5 from=CPU to=CPU
+[CPU] owner=1 job=13 event=EXECUTE phase=5 total=5 type=CPU duration=3
+[IO] owner=3 job=14 event=TRANSITION phase=3 total=5 from=IO to=CPU
+[IO] owner=1 job=11 event=EXECUTE phase=5 total=5 type=IO duration=1
+[CPU] owner=3 job=14 event=EXECUTE phase=4 total=5 type=CPU duration=2
+[IO] owner=3 job=15 event=TRANSITION phase=2 total=5 from=IO to=CPU
+[IO] owner=1 job=14 event=EXECUTE phase=4 total=5 type=IO duration=3
+[CPU] owner=0 job=18 event=TRANSITION phase=4 total=5 from=CPU to=CPU
+[CPU] owner=3 job=15 event=EXECUTE phase=3 total=5 type=CPU duration=3
+[CPU] owner=0 job=20 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[CPU] owner=0 job=18 event=EXECUTE phase=5 total=5 type=CPU duration=3
+[IO] owner=1 job=11 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=0 job=9 event=EXECUTE phase=4 total=5 type=IO duration=3
+[CPU] owner=2 job=20 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[CPU] owner=2 job=20 event=EXECUTE phase=2 total=5 type=CPU duration=2
+[SUBMISSION] owner=2 job=21 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=3 job=21 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=3 job=8 event=FREE reclaimer=3
+[CPU] owner=1 job=20 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[CPU] owner=2 job=21 event=EXECUTE phase=1 total=5 type=CPU duration=2
+[SUBMISSION] owner=1 job=21 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=1 job=11 event=FREE reclaimer=1
+[CPU] owner=2 job=18 event=TRANSITION phase=4 total=5 from=CPU to=IO
+[CPU] owner=3 job=21 event=EXECUTE phase=1 total=5 type=CPU duration=2
+[SUBMISSION] owner=0 job=21 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=0 job=13 event=FREE reclaimer=0
+[CPU] owner=3 job=14 event=TRANSITION phase=4 total=5 from=CPU to=CPU
+[CPU] owner=1 job=20 event=EXECUTE phase=2 total=5 type=CPU duration=1
+[IO] owner=2 job=11 event=TRANSITION phase=4 total=5 from=IO to=IO
+[IO] owner=1 job=12 event=EXECUTE phase=4 total=5 type=IO duration=3
+[IO] owner=2 job=12 event=TRANSITION phase=3 total=5 from=IO to=IO
+[IO] owner=2 job=16 event=EXECUTE phase=2 total=5 type=IO duration=1
+[CPU] owner=1 job=19 event=TRANSITION phase=3 total=5 from=CPU to=CPU
+[CPU] owner=1 job=21 event=EXECUTE phase=1 total=5 type=CPU duration=2
+[CPU] owner=1 job=13 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[CPU] owner=0 job=21 event=EXECUTE phase=1 total=5 type=CPU duration=2
+[CPU] owner=1 job=20 event=TRANSITION phase=2 total=5 from=CPU to=IO
+[CPU] owner=3 job=14 event=EXECUTE phase=5 total=5 type=CPU duration=1
+[IO] owner=1 job=14 event=TRANSITION phase=4 total=5 from=IO to=IO
+[IO] owner=3 job=12 event=EXECUTE phase=4 total=5 type=IO duration=2
+[IO] owner=2 job=16 event=TRANSITION phase=2 total=5 from=IO to=CPU
+[IO] owner=3 job=16 event=EXECUTE phase=2 total=5 type=IO duration=3
+[CPU] owner=3 job=15 event=TRANSITION phase=3 total=5 from=CPU to=CPU
+[CPU] owner=1 job=19 event=EXECUTE phase=4 total=5 type=CPU duration=1
+[CPU] owner=2 job=20 event=TRANSITION phase=2 total=5 from=CPU to=IO
+[CPU] owner=2 job=16 event=EXECUTE phase=3 total=5 type=CPU duration=1
+[CPU] owner=3 job=21 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[CPU] owner=3 job=15 event=EXECUTE phase=4 total=5 type=CPU duration=1
+[CPU] owner=2 job=21 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[CPU] owner=0 job=18 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[IO] owner=0 job=9 event=TRANSITION phase=4 total=5 from=IO to=IO
+[IO] owner=1 job=9 event=EXECUTE phase=5 total=5 type=IO duration=3
+[CPU] owner=3 job=14 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[CPU] owner=1 job=19 event=TRANSITION phase=4 total=5 from=CPU to=IO
+[CPU] owner=2 job=16 event=TRANSITION phase=3 total=5 from=CPU to=IO
+[SUBMISSION] owner=2 job=22 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=3 job=22 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=3 job=14 event=FREE reclaimer=3
+[CPU] owner=2 job=22 event=EXECUTE phase=1 total=5 type=CPU duration=3
+[CPU] owner=3 job=22 event=EXECUTE phase=1 total=5 type=CPU duration=3
+[CPU] owner=3 job=15 event=TRANSITION phase=4 total=5 from=CPU to=CPU
+[CPU] owner=3 job=15 event=EXECUTE phase=5 total=5 type=CPU duration=1
+[SUBMISSION] owner=1 job=22 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=1 job=13 event=FREE reclaimer=1
+[CPU] owner=1 job=22 event=EXECUTE phase=1 total=5 type=CPU duration=1
+[SUBMISSION] owner=0 job=22 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=0 job=18 event=FREE reclaimer=0
+[CPU] owner=0 job=22 event=EXECUTE phase=1 total=5 type=CPU duration=1
+[CPU] owner=1 job=21 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[CPU] owner=1 job=21 event=EXECUTE phase=2 total=5 type=CPU duration=1
+[CPU] owner=0 job=21 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[CPU] owner=0 job=21 event=EXECUTE phase=2 total=5 type=CPU duration=3
+[IO] owner=1 job=12 event=TRANSITION phase=4 total=5 from=IO to=IO
+[IO] owner=0 job=14 event=EXECUTE phase=4 total=5 type=IO duration=2
+[IO] owner=3 job=12 event=TRANSITION phase=4 total=5 from=IO to=IO
+[IO] owner=1 job=15 event=EXECUTE phase=3 total=5 type=IO duration=1
+[CPU] owner=0 job=22 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[CPU] owner=0 job=22 event=EXECUTE phase=2 total=5 type=CPU duration=1
+[CPU] owner=3 job=15 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[CPU] owner=1 job=22 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[CPU] owner=1 job=21 event=TRANSITION phase=2 total=5 from=CPU to=IO
+[IO] owner=3 job=16 event=TRANSITION phase=2 total=5 from=IO to=CPU
+[IO] owner=3 job=17 event=EXECUTE phase=2 total=5 type=IO duration=1
+[CPU] owner=3 job=16 event=EXECUTE phase=3 total=5 type=CPU duration=2
+[IO] owner=1 job=15 event=TRANSITION phase=3 total=5 from=IO to=IO
+[IO] owner=1 job=16 event=EXECUTE phase=3 total=5 type=IO duration=2
+[CPU] owner=0 job=22 event=TRANSITION phase=2 total=5 from=CPU to=IO
+[IO] owner=1 job=9 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=3 job=11 event=EXECUTE phase=5 total=5 type=IO duration=1
+[IO] owner=0 job=14 event=TRANSITION phase=4 total=5 from=IO to=CPU
+[IO] owner=2 job=15 event=EXECUTE phase=4 total=5 type=IO duration=2
+[CPU] owner=0 job=14 event=EXECUTE phase=5 total=5 type=CPU duration=2
+[IO] owner=3 job=17 event=TRANSITION phase=2 total=5 from=IO to=CPU
+[IO] owner=0 job=12 event=EXECUTE phase=4 total=5 type=IO duration=1
+[CPU] owner=3 job=17 event=EXECUTE phase=3 total=5 type=CPU duration=1
+[SUBMISSION] owner=3 job=23 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=3 job=15 event=FREE reclaimer=3
+[CPU] owner=3 job=23 event=EXECUTE phase=1 total=5 type=CPU duration=1
+[CPU] owner=2 job=22 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[CPU] owner=2 job=22 event=EXECUTE phase=2 total=5 type=CPU duration=2
+[SUBMISSION] owner=2 job=23 event=SUBMIT phases=5 to=CPU
+[CPU] owner=3 job=22 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[CPU] owner=2 job=23 event=EXECUTE phase=1 total=5 type=CPU duration=3
+[SUBMISSION] owner=1 job=23 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=1 job=9 event=FREE reclaimer=1
+[CPU] owner=1 job=23 event=EXECUTE phase=1 total=5 type=CPU duration=1
+[SUBMISSION] owner=0 job=23 event=SUBMIT phases=5 to=CPU
+[CPU] owner=0 job=21 event=TRANSITION phase=2 total=5 from=CPU to=IO
+[CPU] owner=0 job=23 event=EXECUTE phase=1 total=5 type=CPU duration=3
+[IO] owner=3 job=11 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=3 job=10 event=EXECUTE phase=5 total=5 type=IO duration=2
+[CPU] owner=3 job=16 event=TRANSITION phase=3 total=5 from=CPU to=IO
+[IO] owner=0 job=12 event=TRANSITION phase=4 total=5 from=IO to=CPU
+[CPU] owner=3 job=17 event=TRANSITION phase=3 total=5 from=CPU to=CPU
+[CPU] owner=3 job=17 event=EXECUTE phase=4 total=5 type=CPU duration=1
+[CPU] owner=0 job=12 event=EXECUTE phase=5 total=5 type=CPU duration=2
+[IO] owner=0 job=16 event=EXECUTE phase=3 total=5 type=IO duration=3
+[IO] owner=1 job=16 event=TRANSITION phase=3 total=5 from=IO to=CPU
+[IO] owner=1 job=17 event=EXECUTE phase=4 total=5 type=IO duration=3
+[CPU] owner=3 job=23 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[CPU] owner=1 job=16 event=EXECUTE phase=4 total=5 type=CPU duration=2
+[CPU] owner=1 job=23 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[CPU] owner=3 job=23 event=EXECUTE phase=2 total=5 type=CPU duration=1
+[CPU] owner=0 job=14 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[IO] owner=2 job=15 event=TRANSITION phase=4 total=5 from=IO to=IO
+[CPU] owner=1 job=23 event=EXECUTE phase=2 total=5 type=CPU duration=3
+[IO] owner=2 job=17 event=EXECUTE phase=3 total=5 type=IO duration=3
+[CPU] owner=3 job=17 event=TRANSITION phase=4 total=5 from=CPU to=CPU
+[CPU] owner=3 job=17 event=EXECUTE phase=5 total=5 type=CPU duration=2
+[CPU] owner=2 job=22 event=TRANSITION phase=2 total=5 from=CPU to=IO
+[CPU] owner=3 job=23 event=TRANSITION phase=2 total=5 from=CPU to=CPU
+[CPU] owner=3 job=23 event=EXECUTE phase=3 total=5 type=CPU duration=2
+[IO] owner=3 job=10 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=0 job=17 event=EXECUTE phase=3 total=5 type=IO duration=3
+[CPU] owner=0 job=12 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[SUBMISSION] owner=3 job=24 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=3 job=11 event=FREE reclaimer=3
+[SUBMISSION] owner=3 job=10 event=FREE reclaimer=3
+[CPU] owner=3 job=24 event=EXECUTE phase=1 total=5 type=CPU duration=1
+[CPU] owner=1 job=16 event=TRANSITION phase=4 total=5 from=CPU to=IO
+[SUBMISSION] owner=2 job=24 event=SUBMIT phases=5 to=CPU
+[CPU] owner=2 job=24 event=EXECUTE phase=1 total=5 type=CPU duration=2
+[CPU] owner=2 job=23 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[SUBMISSION] owner=0 job=24 event=SUBMIT phases=5 to=CPU
+[SUBMISSION] owner=0 job=14 event=FREE reclaimer=0
+[SUBMISSION] owner=0 job=12 event=FREE reclaimer=0
+[CPU] owner=0 job=24 event=EXECUTE phase=1 total=5 type=CPU duration=1
+[SUBMISSION] owner=1 job=24 event=SUBMIT phases=5 to=CPU
+[CPU] owner=1 job=24 event=EXECUTE phase=1 total=5 type=CPU duration=3
+[CPU] owner=0 job=23 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[IO] owner=0 job=16 event=TRANSITION phase=3 total=5 from=IO to=CPU
+[IO] owner=2 job=10 event=EXECUTE phase=5 total=5 type=IO duration=1
+[CPU] owner=0 job=16 event=EXECUTE phase=4 total=5 type=CPU duration=3
+[IO] owner=1 job=17 event=TRANSITION phase=4 total=5 from=IO to=CPU
+[IO] owner=1 job=18 event=EXECUTE phase=3 total=5 type=IO duration=1
+[CPU] owner=3 job=17 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[CPU] owner=1 job=17 event=EXECUTE phase=5 total=5 type=CPU duration=2
+[CPU] owner=3 job=24 event=TRANSITION phase=1 total=5 from=CPU to=CPU
+[CPU] owner=3 job=24 event=EXECUTE phase=2 total=5 type=CPU duration=3
+[CPU] owner=0 job=24 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[CPU] owner=3 job=23 event=TRANSITION phase=3 total=5 from=CPU to=IO
+[CPU] owner=1 job=23 event=TRANSITION phase=2 total=5 from=CPU to=IO
+[IO] owner=2 job=17 event=TRANSITION phase=3 total=5 from=IO to=CPU
+[IO] owner=0 job=11 event=EXECUTE phase=4 total=5 type=IO duration=3
+[CPU] owner=2 job=17 event=EXECUTE phase=4 total=5 type=CPU duration=2
+[IO] owner=2 job=10 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=1 job=10 event=EXECUTE phase=5 total=5 type=IO duration=2
+[IO] owner=1 job=18 event=TRANSITION phase=3 total=5 from=IO to=CPU
+[IO] owner=3 job=18 event=EXECUTE phase=3 total=5 type=IO duration=3
+[CPU] owner=1 job=18 event=EXECUTE phase=4 total=5 type=CPU duration=2
+[CPU] owner=2 job=24 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[IO] owner=0 job=17 event=TRANSITION phase=3 total=5 from=IO to=IO
+[IO] owner=0 job=19 event=EXECUTE phase=2 total=5 type=IO duration=1
+[CPU] owner=1 job=17 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[SUBMISSION] owner=3 job=17 event=FREE reclaimer=3
+[SUBMISSION] owner=2 job=10 event=FREE reclaimer=2
+[CPU] owner=1 job=24 event=TRANSITION phase=1 total=5 from=CPU to=IO
+[SUBMISSION] owner=1 job=17 event=FREE reclaimer=1
+[IO] owner=0 job=19 event=TRANSITION phase=2 total=5 from=IO to=CPU
+[IO] owner=2 job=19 event=EXECUTE phase=2 total=5 type=IO duration=1
+[CPU] owner=0 job=19 event=EXECUTE phase=3 total=5 type=CPU duration=2
+[CPU] owner=1 job=18 event=TRANSITION phase=4 total=5 from=CPU to=CPU
+[CPU] owner=2 job=17 event=TRANSITION phase=4 total=5 from=CPU to=IO
+[CPU] owner=1 job=18 event=EXECUTE phase=5 total=5 type=CPU duration=2
+[CPU] owner=0 job=16 event=TRANSITION phase=4 total=5 from=CPU to=CPU
+[CPU] owner=0 job=16 event=EXECUTE phase=5 total=5 type=CPU duration=1
+[IO] owner=1 job=10 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=0 job=15 event=EXECUTE phase=3 total=5 type=IO duration=3
+[CPU] owner=3 job=24 event=TRANSITION phase=2 total=5 from=CPU to=CPU
+[CPU] owner=3 job=24 event=EXECUTE phase=3 total=5 type=CPU duration=2
+[IO] owner=2 job=19 event=TRANSITION phase=2 total=5 from=IO to=CPU
+[IO] owner=2 job=9 event=EXECUTE phase=5 total=5 type=IO duration=2
+[CPU] owner=2 job=19 event=EXECUTE phase=3 total=5 type=CPU duration=3
+[IO] owner=0 job=11 event=TRANSITION phase=4 total=5 from=IO to=IO
+[IO] owner=3 job=19 event=EXECUTE phase=4 total=5 type=IO duration=1
+[IO] owner=3 job=18 event=TRANSITION phase=3 total=5 from=IO to=CPU
+[IO] owner=3 job=20 event=EXECUTE phase=2 total=5 type=IO duration=3
+[CPU] owner=3 job=18 event=EXECUTE phase=4 total=5 type=CPU duration=2
+[CPU] owner=0 job=16 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[CPU] owner=0 job=19 event=TRANSITION phase=3 total=5 from=CPU to=CPU
+[CPU] owner=0 job=19 event=EXECUTE phase=4 total=5 type=CPU duration=1
+[IO] owner=3 job=19 event=TRANSITION phase=4 total=5 from=IO to=IO
+[IO] owner=0 job=20 event=EXECUTE phase=2 total=5 type=IO duration=3
+[CPU] owner=1 job=18 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[CPU] owner=3 job=24 event=TRANSITION phase=3 total=5 from=CPU to=CPU
+[CPU] owner=3 job=24 event=EXECUTE phase=4 total=5 type=CPU duration=2
+[SUBMISSION] owner=0 job=16 event=FREE reclaimer=0
+[SUBMISSION] owner=1 job=10 event=FREE reclaimer=1
+[SUBMISSION] owner=1 job=18 event=FREE reclaimer=1
+[IO] owner=2 job=9 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=2 job=18 event=EXECUTE phase=5 total=5 type=IO duration=1
+[CPU] owner=0 job=19 event=TRANSITION phase=4 total=5 from=CPU to=IO
+[CPU] owner=3 job=18 event=TRANSITION phase=4 total=5 from=CPU to=IO
+[IO] owner=0 job=15 event=TRANSITION phase=3 total=5 from=IO to=CPU
+[IO] owner=2 job=11 event=EXECUTE phase=5 total=5 type=IO duration=1
+[CPU] owner=0 job=15 event=EXECUTE phase=4 total=5 type=CPU duration=1
+[CPU] owner=2 job=19 event=TRANSITION phase=3 total=5 from=CPU to=CPU
+[CPU] owner=2 job=19 event=EXECUTE phase=4 total=5 type=CPU duration=1
+[IO] owner=2 job=18 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=2 job=12 event=EXECUTE phase=4 total=5 type=IO duration=3
+[IO] owner=3 job=20 event=TRANSITION phase=2 total=5 from=IO to=IO
+[IO] owner=1 job=20 event=EXECUTE phase=3 total=5 type=IO duration=1
+[IO] owner=2 job=11 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=1 job=14 event=EXECUTE phase=5 total=5 type=IO duration=3
+[CPU] owner=0 job=15 event=TRANSITION phase=4 total=5 from=CPU to=CPU
+[CPU] owner=0 job=15 event=EXECUTE phase=5 total=5 type=CPU duration=1
+[CPU] owner=3 job=24 event=TRANSITION phase=4 total=5 from=CPU to=CPU
+[CPU] owner=3 job=24 event=EXECUTE phase=5 total=5 type=CPU duration=2
+[CPU] owner=2 job=19 event=TRANSITION phase=4 total=5 from=CPU to=IO
+[IO] owner=0 job=20 event=TRANSITION phase=2 total=5 from=IO to=IO
+[IO] owner=2 job=20 event=EXECUTE phase=3 total=5 type=IO duration=3
+[IO] owner=1 job=20 event=TRANSITION phase=3 total=5 from=IO to=CPU
+[IO] owner=3 job=21 event=EXECUTE phase=2 total=5 type=IO duration=1
+[CPU] owner=1 job=20 event=EXECUTE phase=4 total=5 type=CPU duration=2
+[CPU] owner=0 job=15 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[SUBMISSION] owner=0 job=15 event=FREE reclaimer=0
+[SUBMISSION] owner=2 job=9 event=FREE reclaimer=2
+[SUBMISSION] owner=2 job=18 event=FREE reclaimer=2
+[SUBMISSION] owner=2 job=11 event=FREE reclaimer=2
+[IO] owner=3 job=21 event=TRANSITION phase=2 total=5 from=IO to=CPU
+[IO] owner=2 job=21 event=EXECUTE phase=2 total=5 type=IO duration=3
+[CPU] owner=3 job=21 event=EXECUTE phase=3 total=5 type=CPU duration=1
+[CPU] owner=3 job=24 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[IO] owner=2 job=12 event=TRANSITION phase=4 total=5 from=IO to=CPU
+[IO] owner=0 job=9 event=EXECUTE phase=5 total=5 type=IO duration=1
+[CPU] owner=2 job=12 event=EXECUTE phase=5 total=5 type=CPU duration=1
+[CPU] owner=1 job=20 event=TRANSITION phase=4 total=5 from=CPU to=IO
+[CPU] owner=3 job=21 event=TRANSITION phase=3 total=5 from=CPU to=IO
+[IO] owner=1 job=14 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=1 job=19 event=EXECUTE phase=5 total=5 type=IO duration=1
+[IO] owner=0 job=9 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=2 job=16 event=EXECUTE phase=4 total=5 type=IO duration=3
+[CPU] owner=2 job=12 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[IO] owner=2 job=20 event=TRANSITION phase=3 total=5 from=IO to=IO
+[IO] owner=1 job=12 event=EXECUTE phase=5 total=5 type=IO duration=3
+[IO] owner=1 job=19 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=3 job=12 event=EXECUTE phase=5 total=5 type=IO duration=2
+[SUBMISSION] owner=3 job=24 event=FREE reclaimer=3
+[SUBMISSION] owner=0 job=9 event=FREE reclaimer=0
+[SUBMISSION] owner=2 job=12 event=FREE reclaimer=2
+[SUBMISSION] owner=1 job=14 event=FREE reclaimer=1
+[SUBMISSION] owner=1 job=19 event=FREE reclaimer=1
+[IO] owner=2 job=21 event=TRANSITION phase=2 total=5 from=IO to=CPU
+[IO] owner=1 job=22 event=EXECUTE phase=2 total=5 type=IO duration=3
+[CPU] owner=2 job=21 event=EXECUTE phase=3 total=5 type=CPU duration=2
+[IO] owner=3 job=12 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=1 job=21 event=EXECUTE phase=3 total=5 type=IO duration=3
+[IO] owner=2 job=16 event=TRANSITION phase=4 total=5 from=IO to=CPU
+[IO] owner=1 job=12 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=1 job=15 event=EXECUTE phase=4 total=5 type=IO duration=3
+[CPU] owner=2 job=16 event=EXECUTE phase=5 total=5 type=CPU duration=1
+[IO] owner=0 job=22 event=EXECUTE phase=3 total=5 type=IO duration=3
+[CPU] owner=2 job=21 event=TRANSITION phase=3 total=5 from=CPU to=IO
+[SUBMISSION] owner=3 job=12 event=FREE reclaimer=3
+[SUBMISSION] owner=1 job=12 event=FREE reclaimer=1
+[CPU] owner=2 job=16 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[IO] owner=1 job=22 event=TRANSITION phase=2 total=5 from=IO to=IO
+[IO] owner=3 job=22 event=EXECUTE phase=2 total=5 type=IO duration=2
+[IO] owner=1 job=21 event=TRANSITION phase=3 total=5 from=IO to=IO
+[IO] owner=0 job=21 event=EXECUTE phase=3 total=5 type=IO duration=1
+[IO] owner=0 job=22 event=TRANSITION phase=3 total=5 from=IO to=CPU
+[IO] owner=3 job=16 event=EXECUTE phase=4 total=5 type=IO duration=2
+[CPU] owner=0 job=22 event=EXECUTE phase=4 total=5 type=CPU duration=1
+[IO] owner=1 job=15 event=TRANSITION phase=4 total=5 from=IO to=IO
+[IO] owner=2 job=15 event=EXECUTE phase=5 total=5 type=IO duration=1
+[IO] owner=3 job=22 event=TRANSITION phase=2 total=5 from=IO to=CPU
+[IO] owner=2 job=22 event=EXECUTE phase=3 total=5 type=IO duration=2
+[CPU] owner=3 job=22 event=EXECUTE phase=3 total=5 type=CPU duration=3
+[IO] owner=0 job=21 event=TRANSITION phase=3 total=5 from=IO to=IO
+[IO] owner=1 job=16 event=EXECUTE phase=5 total=5 type=IO duration=1
+[SUBMISSION] owner=2 job=16 event=FREE reclaimer=2
+[IO] owner=2 job=15 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[CPU] owner=0 job=22 event=TRANSITION phase=4 total=5 from=CPU to=IO
+[IO] owner=2 job=23 event=EXECUTE phase=2 total=5 type=IO duration=3
+[IO] owner=1 job=16 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=0 job=23 event=EXECUTE phase=2 total=5 type=IO duration=2
+[IO] owner=3 job=16 event=TRANSITION phase=4 total=5 from=IO to=IO
+[IO] owner=0 job=24 event=EXECUTE phase=2 total=5 type=IO duration=2
+[IO] owner=2 job=22 event=TRANSITION phase=3 total=5 from=IO to=CPU
+[IO] owner=3 job=23 event=EXECUTE phase=4 total=5 type=IO duration=1
+[CPU] owner=2 job=22 event=EXECUTE phase=4 total=5 type=CPU duration=2
+[IO] owner=3 job=23 event=TRANSITION phase=4 total=5 from=IO to=IO
+[IO] owner=1 job=23 event=EXECUTE phase=3 total=5 type=IO duration=2
+[CPU] owner=3 job=22 event=TRANSITION phase=3 total=5 from=CPU to=IO
+[IO] owner=0 job=23 event=TRANSITION phase=2 total=5 from=IO to=IO
+[IO] owner=2 job=24 event=EXECUTE phase=2 total=5 type=IO duration=2
+[SUBMISSION] owner=2 job=15 event=FREE reclaimer=2
+[SUBMISSION] owner=1 job=16 event=FREE reclaimer=1
+[IO] owner=0 job=24 event=TRANSITION phase=2 total=5 from=IO to=IO
+[IO] owner=0 job=17 event=EXECUTE phase=4 total=5 type=IO duration=1
+[IO] owner=2 job=23 event=TRANSITION phase=2 total=5 from=IO to=CPU
+[IO] owner=1 job=24 event=EXECUTE phase=2 total=5 type=IO duration=2
+[CPU] owner=2 job=23 event=EXECUTE phase=3 total=5 type=CPU duration=2
+[CPU] owner=2 job=22 event=TRANSITION phase=4 total=5 from=CPU to=IO
+[IO] owner=0 job=17 event=TRANSITION phase=4 total=5 from=IO to=IO
+[IO] owner=2 job=17 event=EXECUTE phase=5 total=5 type=IO duration=3
+[IO] owner=1 job=23 event=TRANSITION phase=3 total=5 from=IO to=CPU
+[IO] owner=0 job=11 event=EXECUTE phase=5 total=5 type=IO duration=1
+[CPU] owner=1 job=23 event=EXECUTE phase=4 total=5 type=CPU duration=1
+[IO] owner=2 job=24 event=TRANSITION phase=2 total=5 from=IO to=IO
+[IO] owner=3 job=19 event=EXECUTE phase=5 total=5 type=IO duration=3
+[CPU] owner=2 job=23 event=TRANSITION phase=3 total=5 from=CPU to=CPU
+[CPU] owner=2 job=23 event=EXECUTE phase=4 total=5 type=CPU duration=2
+[IO] owner=1 job=24 event=TRANSITION phase=2 total=5 from=IO to=CPU
+[IO] owner=0 job=19 event=EXECUTE phase=5 total=5 type=IO duration=1
+[CPU] owner=1 job=24 event=EXECUTE phase=3 total=5 type=CPU duration=2
+[CPU] owner=1 job=23 event=TRANSITION phase=4 total=5 from=CPU to=IO
+[IO] owner=0 job=11 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=3 job=18 event=EXECUTE phase=5 total=5 type=IO duration=3
+[SUBMISSION] owner=0 job=11 event=FREE reclaimer=0
+[IO] owner=0 job=19 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=3 job=20 event=EXECUTE phase=3 total=5 type=IO duration=1
+[IO] owner=2 job=17 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=2 job=19 event=EXECUTE phase=5 total=5 type=IO duration=3
+[CPU] owner=1 job=24 event=TRANSITION phase=3 total=5 from=CPU to=IO
+[CPU] owner=2 job=23 event=TRANSITION phase=4 total=5 from=CPU to=CPU
+[CPU] owner=2 job=23 event=EXECUTE phase=5 total=5 type=CPU duration=2
+[IO] owner=3 job=20 event=TRANSITION phase=3 total=5 from=IO to=CPU
+[IO] owner=0 job=20 event=EXECUTE phase=3 total=5 type=IO duration=3
+[CPU] owner=3 job=20 event=EXECUTE phase=4 total=5 type=CPU duration=3
+[IO] owner=3 job=19 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=1 job=20 event=EXECUTE phase=5 total=5 type=IO duration=3
+[IO] owner=3 job=18 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=3 job=21 event=EXECUTE phase=4 total=5 type=IO duration=2
+[SUBMISSION] owner=3 job=19 event=FREE reclaimer=3
+[SUBMISSION] owner=3 job=18 event=FREE reclaimer=3
+[SUBMISSION] owner=0 job=19 event=FREE reclaimer=0
+[SUBMISSION] owner=2 job=17 event=FREE reclaimer=2
+[CPU] owner=2 job=23 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[IO] owner=2 job=19 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=2 job=20 event=EXECUTE phase=4 total=5 type=IO duration=2
+[CPU] owner=3 job=20 event=TRANSITION phase=4 total=5 from=CPU to=IO
+[IO] owner=0 job=20 event=TRANSITION phase=3 total=5 from=IO to=IO
+[IO] owner=3 job=21 event=TRANSITION phase=4 total=5 from=IO to=IO
+[IO] owner=2 job=21 event=EXECUTE phase=4 total=5 type=IO duration=3
+[IO] owner=1 job=22 event=EXECUTE phase=3 total=5 type=IO duration=1
+[IO] owner=1 job=20 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=1 job=21 event=EXECUTE phase=4 total=5 type=IO duration=2
+[IO] owner=1 job=22 event=TRANSITION phase=3 total=5 from=IO to=IO
+[IO] owner=1 job=15 event=EXECUTE phase=5 total=5 type=IO duration=1
+[SUBMISSION] owner=2 job=23 event=FREE reclaimer=2
+[SUBMISSION] owner=2 job=19 event=FREE reclaimer=2
+[SUBMISSION] owner=1 job=20 event=FREE reclaimer=1
+[IO] owner=2 job=20 event=TRANSITION phase=4 total=5 from=IO to=IO
+[IO] owner=0 job=21 event=EXECUTE phase=4 total=5 type=IO duration=3
+[IO] owner=1 job=15 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=0 job=22 event=EXECUTE phase=5 total=5 type=IO duration=2
+[IO] owner=1 job=21 event=TRANSITION phase=4 total=5 from=IO to=IO
+[IO] owner=3 job=16 event=EXECUTE phase=5 total=5 type=IO duration=1
+[IO] owner=2 job=21 event=TRANSITION phase=4 total=5 from=IO to=CPU
+[IO] owner=3 job=23 event=EXECUTE phase=5 total=5 type=IO duration=2
+[CPU] owner=2 job=21 event=EXECUTE phase=5 total=5 type=CPU duration=3
+[IO] owner=3 job=16 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=3 job=22 event=EXECUTE phase=4 total=5 type=IO duration=1
+[IO] owner=0 job=22 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=0 job=23 event=EXECUTE phase=3 total=5 type=IO duration=2
+[IO] owner=3 job=22 event=TRANSITION phase=4 total=5 from=IO to=IO
+[IO] owner=0 job=24 event=EXECUTE phase=3 total=5 type=IO duration=2
+[SUBMISSION] owner=3 job=16 event=FREE reclaimer=3
+[SUBMISSION] owner=0 job=22 event=FREE reclaimer=0
+[SUBMISSION] owner=1 job=15 event=FREE reclaimer=1
+[IO] owner=0 job=21 event=TRANSITION phase=4 total=5 from=IO to=CPU
+[IO] owner=2 job=22 event=EXECUTE phase=5 total=5 type=IO duration=3
+[CPU] owner=0 job=21 event=EXECUTE phase=5 total=5 type=CPU duration=3
+[IO] owner=3 job=23 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=0 job=17 event=EXECUTE phase=5 total=5 type=IO duration=3
+[CPU] owner=2 job=21 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[IO] owner=0 job=23 event=TRANSITION phase=3 total=5 from=IO to=IO
+[IO] owner=2 job=24 event=EXECUTE phase=3 total=5 type=IO duration=2
+[IO] owner=0 job=24 event=TRANSITION phase=3 total=5 from=IO to=CPU
+[IO] owner=1 job=23 event=EXECUTE phase=5 total=5 type=IO duration=3
+[CPU] owner=0 job=24 event=EXECUTE phase=4 total=5 type=CPU duration=3
+[SUBMISSION] owner=3 job=23 event=FREE reclaimer=3
+[SUBMISSION] owner=2 job=21 event=FREE reclaimer=2
+[IO] owner=2 job=22 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=1 job=24 event=EXECUTE phase=4 total=5 type=IO duration=2
+[CPU] owner=0 job=21 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[IO] owner=0 job=17 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=3 job=20 event=EXECUTE phase=5 total=5 type=IO duration=1
+[IO] owner=2 job=24 event=TRANSITION phase=3 total=5 from=IO to=IO
+[IO] owner=0 job=20 event=EXECUTE phase=4 total=5 type=IO duration=2
+[IO] owner=3 job=20 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=3 job=21 event=EXECUTE phase=5 total=5 type=IO duration=1
+[CPU] owner=0 job=24 event=TRANSITION phase=4 total=5 from=CPU to=CPU
+[CPU] owner=0 job=24 event=EXECUTE phase=5 total=5 type=CPU duration=1
+[IO] owner=1 job=23 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=1 job=22 event=EXECUTE phase=4 total=5 type=IO duration=3
+[IO] owner=1 job=24 event=TRANSITION phase=4 total=5 from=IO to=CPU
+[IO] owner=2 job=20 event=EXECUTE phase=5 total=5 type=IO duration=1
+[CPU] owner=1 job=24 event=EXECUTE phase=5 total=5 type=CPU duration=3
+[IO] owner=3 job=21 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=1 job=21 event=EXECUTE phase=5 total=5 type=IO duration=1
+[IO] owner=0 job=20 event=TRANSITION phase=4 total=5 from=IO to=IO
+[IO] owner=3 job=22 event=EXECUTE phase=5 total=5 type=IO duration=3
+[CPU] owner=0 job=24 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[SUBMISSION] owner=3 job=20 event=FREE reclaimer=3
+[SUBMISSION] owner=3 job=21 event=FREE reclaimer=3
+[SUBMISSION] owner=0 job=21 event=FREE reclaimer=0
+[SUBMISSION] owner=0 job=17 event=FREE reclaimer=0
+[SUBMISSION] owner=0 job=24 event=FREE reclaimer=0
+[SUBMISSION] owner=2 job=22 event=FREE reclaimer=2
+[SUBMISSION] owner=1 job=23 event=FREE reclaimer=1
+[IO] owner=2 job=20 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=0 job=23 event=EXECUTE phase=4 total=5 type=IO duration=3
+[IO] owner=1 job=21 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[IO] owner=2 job=24 event=EXECUTE phase=4 total=5 type=IO duration=3
+[IO] owner=1 job=22 event=TRANSITION phase=4 total=5 from=IO to=CPU
+[IO] owner=0 job=20 event=EXECUTE phase=5 total=5 type=IO duration=2
+[CPU] owner=1 job=22 event=EXECUTE phase=5 total=5 type=CPU duration=2
+[CPU] owner=1 job=24 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[IO] owner=3 job=22 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[SUBMISSION] owner=3 job=22 event=FREE reclaimer=3
+[SUBMISSION] owner=2 job=20 event=FREE reclaimer=2
+[SUBMISSION] owner=1 job=21 event=FREE reclaimer=1
+[SUBMISSION] owner=1 job=24 event=FREE reclaimer=1
+[IO] owner=0 job=23 event=TRANSITION phase=4 total=5 from=IO to=CPU
+[CPU] owner=0 job=23 event=EXECUTE phase=5 total=5 type=CPU duration=1
+[IO] owner=2 job=24 event=TRANSITION phase=4 total=5 from=IO to=CPU
+[CPU] owner=2 job=24 event=EXECUTE phase=5 total=5 type=CPU duration=2
+[IO] owner=0 job=20 event=COMPLETE phase=5 total=5 from=IO to=FINISHED
+[CPU] owner=1 job=22 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[CPU] owner=0 job=23 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[CPU] owner=2 job=24 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+[SUBMISSION] owner=0 job=20 event=FREE reclaimer=0
+[SUBMISSION] owner=0 job=23 event=FREE reclaimer=0
+[SUBMISSION] owner=2 job=24 event=FREE reclaimer=2
+[SUBMISSION] owner=1 job=22 event=FREE reclaimer=1
+[SCHEDULER] event=SHUTDOWN status=NORMAL

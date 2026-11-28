@@ -1,0 +1,19 @@
+[OK  ] baseline                          exit=0 (expected 0)
+[OK  ] duplicate_phase          exit=1 detected=duplicate_phase                          duplicated EXECUTE phase 3 of owner=2 job=0 (line 27)
+[OK  ] missing_phase            exit=1 detected=missing_phase                            deleted EXECUTE phase 3 of owner=2 job=0 (line 27)
+[OK  ] incorrect_ordering       exit=1 detected=out_of_order                             swapped phase numbers 2<->3 of owner=2 job=0 (lines 11, 27)
+[OK  ] invalid_transition       exit=1 detected=invalid_transition                       changed TRANSITION to=IO -> to=CPU for owner=2 job=0 (line 10)
+[OK  ] premature_completion     exit=1 detected=premature_complete                       replaced TRANSITION after phase 3 with COMPLETE for owner=1 job=0 (line 53)
+[OK  ] incorrect_ownership      exit=1 detected=wrong_owner_free                         FREE of owner=1 job=0 attributed to reclaimer=2 (line 115)
+[OK  ] missing_reclamation      exit=1 detected=not_reclaimed                            deleted FREE of owner=1 job=0 (line 115)
+[OK  ] duplicate_reclamation    exit=1 detected=duplicate_free                           duplicated FREE of owner=1 job=0 (line 115)
+[OK  ] truncated_output         exit=1 detected=unfinished,lifecycle_markers,malformed   truncated output at byte 48130 of 80217 (mid-line)
+[OK  ] incorrect_worker_type    exit=1 detected=wrong_worker                             CPU phase of owner=0 job=0 logged by IO worker (line 3)
+[OK  ] not_cpu_first            exit=1 detected=not_cpu_first                            first phase of owner=0 job=0 relabelled type=IO (line 3)
+[OK  ] execute_before_submit    exit=1 detected=exec_before_submit                       moved SUBMIT of owner=0 job=0 after its first EXECUTE
+[OK  ] duplicate_completion     exit=1 detected=duplicate_complete                       duplicated COMPLETE of owner=1 job=0 (line 83)
+[OK  ] free_before_completion   exit=1 detected=premature_free                           moved FREE of owner=1 job=0 to directly after its SUBMIT
+[OK  ] malformed_event          exit=1 detected=malformed                                inserted legacy-format line at line 602
+[OK  ] execute_after_free       exit=1 detected=exec_after_complete                      replayed final EXECUTE of owner=1 job=0 after its FREE
+
+17/17 negative-test cases behaved as expected

@@ -1,0 +1,58 @@
+# corruption: replaced TRANSITION after phase 3 with COMPLETE for owner=2 job=0 (line 49)
+# exit code: 1
+
+========== SCHEDULER VERIFICATION ==========
+
+[PASS] Total jobs submitted: 100/100
+[PASS] Submission threads observed: 4/4
+[PASS] Jobs per submission thread (expected 25): 0:25, 1:25, 2:25, 3:25
+[PASS] Unique jobs: 100/100
+[PASS] Total phases executed: 500/500
+[PASS] Unique phases executed: 500/500
+[PASS] Jobs with exactly 5 phases: 100/100
+[PASS] Unrecognized or malformed scheduler events: 0
+[PASS] Duplicate job submissions: 0
+[PASS] Events before job submission: 0
+[PASS] Jobs not beginning with a CPU phase: 0
+[PASS] Jobs with incorrect phase count: 0
+[PASS] Duplicate phase executions: 0
+[PASS] Missing phase executions: 0
+[PASS] Out-of-order phases: 0
+[PASS] Incorrect worker types: 0
+[PASS] Invalid queue transitions: 0
+[FAIL] Premature job completions: 1
+[FAIL] Duplicate job completions: 1
+[FAIL] Activity after job completion: 3
+[PASS] Reclamations before completion: 0
+[PASS] Duplicate memory reclamations: 0
+[PASS] Jobs reclaimed by incorrect owners: 0
+[PASS] Jobs completed: 100/100
+[PASS] Jobs reclaimed: 100/100
+[PASS] Jobs remaining unfinished: 0
+[PASS] Completed jobs not reclaimed: 0
+[PASS] Incorrect memory reclamations: 0
+[PASS] Scheduler START/SHUTDOWN marker problems: 0
+
+CPU phases executed: 291 (total duration 558s)
+IO phases executed: 209 (total duration 437s)
+Event lines parsed: 1202
+
+---------- FAILURE DETAILS ----------
+
+Premature job completions (1):
+    [owner=2 job=0, phase=3, line 49] completed after phase 3 of 5; phases never executed: 4,5
+        > [IO] owner=2 job=0 event=COMPLETE phase=3 total=5 from=IO to=FINISHED
+
+Duplicate job completions (1):
+    [owner=2 job=0, phase=5, line 87] job already completed at line 49
+        > [CPU] owner=2 job=0 event=COMPLETE phase=5 total=5 from=CPU to=FINISHED
+
+Activity after job completion (3):
+    [owner=2 job=0, phase=4, line 52] phase executed after job completed (line 49)
+        > [CPU] owner=2 job=0 event=EXECUTE phase=4 total=5 type=CPU duration=1
+    [owner=2 job=0, phase=4, line 62] transition after job completed (line 49)
+        > [CPU] owner=2 job=0 event=TRANSITION phase=4 total=5 from=CPU to=CPU
+    [owner=2 job=0, phase=5, line 63] phase executed after job completed (line 49)
+        > [CPU] owner=2 job=0 event=EXECUTE phase=5 total=5 type=CPU duration=2
+
+RESULT: VERIFICATION FAILED

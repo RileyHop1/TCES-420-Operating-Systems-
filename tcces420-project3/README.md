@@ -134,15 +134,12 @@ Every event is one line in `key=value` form, with phases numbered from 1:
 
 These results support the correctness of the observed runs. They do not show that the scheduler is free of data races or memory leaks.
 
-See [VERIFICATION.md](VERIFICATION.md) for full details, including the unrelated bugs found and fixed.
-
 ## Project Structure
 
 ```text
 tcces420-project3/
 ├── Makefile
 ├── README.md
-├── VERIFICATION.md           # Verification results, change summary, bug list
 ├── include/
 │   ├── scheduler.h           # Thread/job counts, SchedulerContext
 │   ├── utils.h               # Queue and Job interfaces
